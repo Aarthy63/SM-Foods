@@ -1,0 +1,2711 @@
+{
+  "categories": [
+    {
+      "id": "fried-rice-noodles",
+      "name": "Fried Rice & Noodles",
+      "tagline": "Wok-tossed, smoky and generous.",
+      "image": "/images/fried-rice.jpg",
+      "order": 1,
+      "icon": "🍜"
+    },
+    {
+      "id": "indian-breads",
+      "name": "Indian Breads",
+      "tagline": "Straight from the tandoor, brushed with butter.",
+      "image": "/images/breads.jpg",
+      "order": 2,
+      "icon": "🫓"
+    },
+    {
+      "id": "north-indian-gravy",
+      "name": "North Indian Gravy",
+      "tagline": "Slow-simmered masalas and rich gravies.",
+      "image": "/images/gravy.jpg",
+      "order": 3,
+      "icon": "🍛"
+    },
+    {
+      "id": "grill-tandoori-bbq",
+      "name": "Grill · Tandoori · BBQ",
+      "tagline": "Charred over live fire, served with chutney.",
+      "image": "/images/tandoori.jpg",
+      "order": 4,
+      "icon": "🍗"
+    }
+  ],
+  "products": [
+    {
+      "id": "veg-fried-rice-or-noodles",
+      "name": "Veg Fried Rice or Noodles",
+      "categoryId": "fried-rice-noodles",
+      "price": 129,
+      "veg": true,
+      "description": "Long-grain rice or hakka noodles tossed with garden vegetables and soy.",
+      "image": "/images/dishes/veg-fried-rice-or-noodles.svg",
+      "available": true,
+      "featured": false,
+      "order": 1,
+      "rating": 4.7,
+      "reviews": 51,
+      "discount": 15,
+      "tags": [
+        "recommended",
+        "special"
+      ],
+      "spice": 0,
+      "sizes": [
+        {
+          "label": "Regular",
+          "delta": 0
+        },
+        {
+          "label": "Large",
+          "delta": 60
+        }
+      ],
+      "prepTime": 13,
+      "calories": 447
+    },
+    {
+      "id": "paneer-fried-rice-or-noodles",
+      "name": "Paneer Fried Rice or Noodles",
+      "categoryId": "fried-rice-noodles",
+      "price": 149,
+      "veg": true,
+      "description": "Cubes of fresh paneer, spring onion and a whisper of garlic.",
+      "image": "/images/dishes/paneer-fried-rice-or-noodles.svg",
+      "available": true,
+      "featured": false,
+      "order": 2,
+      "rating": 4.9,
+      "reviews": 143,
+      "discount": 15,
+      "tags": [],
+      "spice": 2,
+      "sizes": [
+        {
+          "label": "Regular",
+          "delta": 0
+        },
+        {
+          "label": "Large",
+          "delta": 60
+        }
+      ],
+      "prepTime": 25,
+      "calories": 599
+    },
+    {
+      "id": "mushroom-fried-rice-or-noodles",
+      "name": "Mushroom Fried Rice or Noodles",
+      "categoryId": "fried-rice-noodles",
+      "price": 149,
+      "veg": true,
+      "description": "Button mushrooms seared in the wok for a deep savoury note.",
+      "image": "/images/dishes/mushroom-fried-rice-or-noodles.svg",
+      "available": true,
+      "featured": false,
+      "order": 3,
+      "rating": 4.3,
+      "reviews": 57,
+      "discount": 0,
+      "tags": [
+        "recommended"
+      ],
+      "spice": 0,
+      "sizes": [
+        {
+          "label": "Regular",
+          "delta": 0
+        },
+        {
+          "label": "Large",
+          "delta": 60
+        }
+      ],
+      "prepTime": 23,
+      "calories": 513
+    },
+    {
+      "id": "gobi-fried-rice-or-noodles",
+      "name": "Gobi Fried Rice or Noodles",
+      "categoryId": "fried-rice-noodles",
+      "price": 149,
+      "veg": true,
+      "description": "Crisp cauliflower florets, chilli and coriander stem.",
+      "image": "/images/dishes/gobi-fried-rice-or-noodles.svg",
+      "available": true,
+      "featured": false,
+      "order": 4,
+      "rating": 4.9,
+      "reviews": 163,
+      "discount": 15,
+      "tags": [],
+      "spice": 1,
+      "sizes": [
+        {
+          "label": "Regular",
+          "delta": 0
+        },
+        {
+          "label": "Large",
+          "delta": 60
+        }
+      ],
+      "prepTime": 25,
+      "calories": 319
+    },
+    {
+      "id": "egg-fried-rice-or-noodles",
+      "name": "Egg Fried Rice or Noodles",
+      "categoryId": "fried-rice-noodles",
+      "price": 159,
+      "veg": false,
+      "description": "Classic egg fried rice with soft scrambled egg ribbons.",
+      "image": "/images/dishes/egg-fried-rice-or-noodles.svg",
+      "available": true,
+      "featured": false,
+      "order": 5,
+      "rating": 4.5,
+      "reviews": 59,
+      "discount": 15,
+      "tags": [
+        "bestseller"
+      ],
+      "spice": 2,
+      "sizes": [
+        {
+          "label": "Regular",
+          "delta": 0
+        },
+        {
+          "label": "Large",
+          "delta": 60
+        }
+      ],
+      "prepTime": 17,
+      "calories": 395
+    },
+    {
+      "id": "chicken-fried-rice-or-noodles",
+      "name": "Chicken Fried Rice or Noodles",
+      "categoryId": "fried-rice-noodles",
+      "price": 179,
+      "veg": false,
+      "description": "Shredded chicken, high-heat wok toss and toasted pepper.",
+      "image": "/images/dishes/chicken-fried-rice-or-noodles.svg",
+      "available": true,
+      "featured": false,
+      "order": 6,
+      "rating": 4.6,
+      "reviews": 50,
+      "discount": 10,
+      "tags": [],
+      "spice": 2,
+      "sizes": [
+        {
+          "label": "Regular",
+          "delta": 0
+        },
+        {
+          "label": "Large",
+          "delta": 60
+        }
+      ],
+      "prepTime": 18,
+      "calories": 326
+    },
+    {
+      "id": "veg-mix-fried-rice-or-noodles",
+      "name": "Veg Mix Fried Rice or Noodles",
+      "categoryId": "fried-rice-noodles",
+      "price": 169,
+      "veg": true,
+      "description": "Our house mix — extra vegetables, extra crunch.",
+      "image": "/images/dishes/veg-mix-fried-rice-or-noodles.svg",
+      "available": true,
+      "featured": false,
+      "order": 7,
+      "rating": 4.1,
+      "reviews": 165,
+      "discount": 0,
+      "tags": [
+        "recommended"
+      ],
+      "spice": 0,
+      "sizes": [
+        {
+          "label": "Regular",
+          "delta": 0
+        },
+        {
+          "label": "Large",
+          "delta": 60
+        }
+      ],
+      "prepTime": 15,
+      "calories": 561
+    },
+    {
+      "id": "tandoori-roti",
+      "name": "Tandoori Roti",
+      "categoryId": "indian-breads",
+      "price": 30,
+      "veg": true,
+      "description": "Whole-wheat roti slapped onto the clay tandoor.",
+      "image": "/images/dishes/tandoori-roti.svg",
+      "available": true,
+      "featured": false,
+      "order": 8,
+      "rating": 4.9,
+      "reviews": 183,
+      "discount": 15,
+      "tags": [
+        "recommended"
+      ],
+      "spice": 0,
+      "sizes": [],
+      "prepTime": 15,
+      "calories": 519
+    },
+    {
+      "id": "butter-roti",
+      "name": "Butter Roti",
+      "categoryId": "indian-breads",
+      "price": 35,
+      "veg": true,
+      "description": "Tandoori roti finished with a generous brush of butter.",
+      "image": "/images/dishes/butter-roti.svg",
+      "available": true,
+      "featured": false,
+      "order": 9,
+      "rating": 4.1,
+      "reviews": 45,
+      "discount": 0,
+      "tags": [
+        "recommended"
+      ],
+      "spice": 0,
+      "sizes": [],
+      "prepTime": 13,
+      "calories": 321
+    },
+    {
+      "id": "plain-naan",
+      "name": "Plain Naan",
+      "categoryId": "indian-breads",
+      "price": 45,
+      "veg": true,
+      "description": "Soft, pillowed naan with a blistered top.",
+      "image": "/images/dishes/plain-naan.svg",
+      "available": true,
+      "featured": false,
+      "order": 10,
+      "rating": 4.8,
+      "reviews": 162,
+      "discount": 10,
+      "tags": [
+        "recommended"
+      ],
+      "spice": 0,
+      "sizes": [],
+      "prepTime": 14,
+      "calories": 378
+    },
+    {
+      "id": "butter-naan",
+      "name": "Butter Naan",
+      "categoryId": "indian-breads",
+      "price": 55,
+      "veg": true,
+      "description": "Classic naan, glossed with melted butter.",
+      "image": "/images/dishes/butter-naan.svg",
+      "available": true,
+      "featured": false,
+      "order": 11,
+      "rating": 4.2,
+      "reviews": 146,
+      "discount": 10,
+      "tags": [],
+      "spice": 2,
+      "sizes": [],
+      "prepTime": 22,
+      "calories": 302
+    },
+    {
+      "id": "garlic-naan",
+      "name": "Garlic Naan",
+      "categoryId": "indian-breads",
+      "price": 65,
+      "veg": true,
+      "description": "Fresh garlic and coriander pressed into the dough.",
+      "image": "/images/dishes/garlic-naan.svg",
+      "available": true,
+      "featured": false,
+      "order": 12,
+      "rating": 4.5,
+      "reviews": 169,
+      "discount": 0,
+      "tags": [
+        "bestseller"
+      ],
+      "spice": 1,
+      "sizes": [],
+      "prepTime": 15,
+      "calories": 505
+    },
+    {
+      "id": "cheese-garlic-naan",
+      "name": "Cheese Garlic Naan",
+      "categoryId": "indian-breads",
+      "price": 89,
+      "veg": true,
+      "description": "Molten cheese inside, garlic butter on top.",
+      "image": "/images/dishes/cheese-garlic-naan.svg",
+      "available": true,
+      "featured": false,
+      "order": 13,
+      "rating": 4.1,
+      "reviews": 45,
+      "discount": 0,
+      "tags": [
+        "recommended"
+      ],
+      "spice": 0,
+      "sizes": [],
+      "prepTime": 25,
+      "calories": 501
+    },
+    {
+      "id": "kulcha",
+      "name": "Kulcha",
+      "categoryId": "indian-breads",
+      "price": 55,
+      "veg": true,
+      "description": "Leavened kulcha with a flaky, golden crust.",
+      "image": "/images/dishes/kulcha.svg",
+      "available": true,
+      "featured": false,
+      "order": 14,
+      "rating": 4.3,
+      "reviews": 97,
+      "discount": 0,
+      "tags": [],
+      "spice": 1,
+      "sizes": [],
+      "prepTime": 23,
+      "calories": 373
+    },
+    {
+      "id": "butter-kulcha",
+      "name": "Butter Kulcha",
+      "categoryId": "indian-breads",
+      "price": 89,
+      "veg": true,
+      "description": "Kulcha split and buttered till it shines.",
+      "image": "/images/dishes/butter-kulcha.svg",
+      "available": true,
+      "featured": false,
+      "order": 15,
+      "rating": 4.7,
+      "reviews": 91,
+      "discount": 15,
+      "tags": [],
+      "spice": 1,
+      "sizes": [],
+      "prepTime": 17,
+      "calories": 367
+    },
+    {
+      "id": "paneer-kulcha",
+      "name": "Paneer Kulcha",
+      "categoryId": "indian-breads",
+      "price": 99,
+      "veg": true,
+      "description": "Stuffed with spiced paneer and green chilli.",
+      "image": "/images/dishes/paneer-kulcha.svg",
+      "available": true,
+      "featured": false,
+      "order": 16,
+      "rating": 4.1,
+      "reviews": 195,
+      "discount": 15,
+      "tags": [
+        "recommended",
+        "special"
+      ],
+      "spice": 0,
+      "sizes": [],
+      "prepTime": 23,
+      "calories": 471
+    },
+    {
+      "id": "paneer-butter-masala",
+      "name": "Paneer Butter Masala",
+      "categoryId": "north-indian-gravy",
+      "price": 199,
+      "veg": true,
+      "description": "Tomato-cashew gravy, tomato sweetness and a swirl of cream.",
+      "image": "/images/dishes/paneer-butter-masala.svg",
+      "available": true,
+      "featured": false,
+      "order": 17,
+      "rating": 4.9,
+      "reviews": 173,
+      "discount": 0,
+      "tags": [],
+      "spice": 2,
+      "sizes": [
+        {
+          "label": "Half",
+          "delta": -50
+        },
+        {
+          "label": "Full",
+          "delta": 0
+        }
+      ],
+      "prepTime": 17,
+      "calories": 269
+    },
+    {
+      "id": "shahi-paneer",
+      "name": "Shahi Paneer",
+      "categoryId": "north-indian-gravy",
+      "price": 209,
+      "veg": true,
+      "description": "Royal Mughlai gravy with cashew, cream and cardamom.",
+      "image": "/images/dishes/shahi-paneer.svg",
+      "available": true,
+      "featured": false,
+      "order": 18,
+      "rating": 4.4,
+      "reviews": 128,
+      "discount": 0,
+      "tags": [],
+      "spice": 2,
+      "sizes": [
+        {
+          "label": "Half",
+          "delta": -50
+        },
+        {
+          "label": "Full",
+          "delta": 0
+        }
+      ],
+      "prepTime": 14,
+      "calories": 224
+    },
+    {
+      "id": "palak-paneer",
+      "name": "Palak Paneer",
+      "categoryId": "north-indian-gravy",
+      "price": 209,
+      "veg": true,
+      "description": "Silky spinach purée with soft paneer cubes.",
+      "image": "/images/dishes/palak-paneer.svg",
+      "available": true,
+      "featured": false,
+      "order": 19,
+      "rating": 4.8,
+      "reviews": 42,
+      "discount": 10,
+      "tags": [
+        "recommended",
+        "special"
+      ],
+      "spice": 0,
+      "sizes": [
+        {
+          "label": "Half",
+          "delta": -50
+        },
+        {
+          "label": "Full",
+          "delta": 0
+        }
+      ],
+      "prepTime": 24,
+      "calories": 318
+    },
+    {
+      "id": "paneer-tikka-masala",
+      "name": "Paneer Tikka Masala",
+      "categoryId": "north-indian-gravy",
+      "price": 219,
+      "veg": true,
+      "description": "Charred paneer tikka simmered in a smoky masala.",
+      "image": "/images/dishes/paneer-tikka-masala.svg",
+      "available": true,
+      "featured": false,
+      "order": 20,
+      "rating": 4.2,
+      "reviews": 126,
+      "discount": 10,
+      "tags": [
+        "recommended"
+      ],
+      "spice": 0,
+      "sizes": [
+        {
+          "label": "Half",
+          "delta": -50
+        },
+        {
+          "label": "Full",
+          "delta": 0
+        }
+      ],
+      "prepTime": 20,
+      "calories": 342
+    },
+    {
+      "id": "kadai-paneer",
+      "name": "Kadai Paneer",
+      "categoryId": "north-indian-gravy",
+      "price": 219,
+      "veg": true,
+      "description": "Paneer, peppers and onion in a coarse kadai masala.",
+      "image": "/images/dishes/kadai-paneer.svg",
+      "available": true,
+      "featured": false,
+      "order": 21,
+      "rating": 4.5,
+      "reviews": 29,
+      "discount": 0,
+      "tags": [
+        "bestseller"
+      ],
+      "spice": 2,
+      "sizes": [
+        {
+          "label": "Half",
+          "delta": -50
+        },
+        {
+          "label": "Full",
+          "delta": 0
+        }
+      ],
+      "prepTime": 23,
+      "calories": 485
+    },
+    {
+      "id": "mushroom-masala",
+      "name": "Mushroom Masala",
+      "categoryId": "north-indian-gravy",
+      "price": 199,
+      "veg": true,
+      "description": "Mushrooms in an onion-tomato masala with kasuri methi.",
+      "image": "/images/dishes/mushroom-masala.svg",
+      "available": true,
+      "featured": false,
+      "order": 22,
+      "rating": 4,
+      "reviews": 114,
+      "discount": 10,
+      "tags": [
+        "bestseller",
+        "special"
+      ],
+      "spice": 0,
+      "sizes": [
+        {
+          "label": "Half",
+          "delta": -50
+        },
+        {
+          "label": "Full",
+          "delta": 0
+        }
+      ],
+      "prepTime": 18,
+      "calories": 270
+    },
+    {
+      "id": "butter-chicken-masala",
+      "name": "Butter Chicken Masala",
+      "categoryId": "north-indian-gravy",
+      "price": 229,
+      "veg": false,
+      "description": "Tandoori chicken folded into a velvety tomato butter gravy.",
+      "image": "/images/dishes/butter-chicken-masala.svg",
+      "available": true,
+      "featured": false,
+      "order": 23,
+      "rating": 4.4,
+      "reviews": 88,
+      "discount": 0,
+      "tags": [],
+      "spice": 1,
+      "sizes": [
+        {
+          "label": "Half",
+          "delta": -50
+        },
+        {
+          "label": "Full",
+          "delta": 0
+        }
+      ],
+      "prepTime": 16,
+      "calories": 184
+    },
+    {
+      "id": "chicken-tikka-masala",
+      "name": "Chicken Tikka Masala",
+      "categoryId": "north-indian-gravy",
+      "price": 249,
+      "veg": false,
+      "description": "Smoked chicken tikka, tomato masala and fresh cream.",
+      "image": "/images/dishes/chicken-tikka-masala.svg",
+      "available": true,
+      "featured": false,
+      "order": 24,
+      "rating": 4.9,
+      "reviews": 183,
+      "discount": 15,
+      "tags": [
+        "recommended"
+      ],
+      "spice": 0,
+      "sizes": [
+        {
+          "label": "Half",
+          "delta": -50
+        },
+        {
+          "label": "Full",
+          "delta": 0
+        }
+      ],
+      "prepTime": 25,
+      "calories": 459
+    },
+    {
+      "id": "kadai-chicken",
+      "name": "Kadai Chicken",
+      "categoryId": "north-indian-gravy",
+      "price": 269,
+      "veg": false,
+      "description": "Chicken cooked with peppers, onion and crushed spices.",
+      "image": "/images/dishes/kadai-chicken.svg",
+      "available": true,
+      "featured": false,
+      "order": 25,
+      "rating": 4,
+      "reviews": 44,
+      "discount": 0,
+      "tags": [
+        "bestseller"
+      ],
+      "spice": 2,
+      "sizes": [
+        {
+          "label": "Half",
+          "delta": -50
+        },
+        {
+          "label": "Full",
+          "delta": 0
+        }
+      ],
+      "prepTime": 12,
+      "calories": 320
+    },
+    {
+      "id": "chicken-masala",
+      "name": "Chicken Masala",
+      "categoryId": "north-indian-gravy",
+      "price": 229,
+      "veg": false,
+      "description": "Home-style chicken curry with a thick, spicy gravy.",
+      "image": "/images/dishes/chicken-masala.svg",
+      "available": true,
+      "featured": false,
+      "order": 26,
+      "rating": 4.4,
+      "reviews": 168,
+      "discount": 0,
+      "tags": [
+        "recommended",
+        "special"
+      ],
+      "spice": 0,
+      "sizes": [
+        {
+          "label": "Half",
+          "delta": -50
+        },
+        {
+          "label": "Full",
+          "delta": 0
+        }
+      ],
+      "prepTime": 12,
+      "calories": 264
+    },
+    {
+      "id": "prawn-masala",
+      "name": "Prawn Masala",
+      "categoryId": "north-indian-gravy",
+      "price": 299,
+      "veg": false,
+      "description": "Plump prawns in a coastal-style masala.",
+      "image": "/images/dishes/prawn-masala.svg",
+      "available": true,
+      "featured": false,
+      "order": 27,
+      "rating": 4.5,
+      "reviews": 189,
+      "discount": 0,
+      "tags": [
+        "bestseller"
+      ],
+      "spice": 0,
+      "sizes": [
+        {
+          "label": "Half",
+          "delta": -50
+        },
+        {
+          "label": "Full",
+          "delta": 0
+        }
+      ],
+      "prepTime": 17,
+      "calories": 465
+    },
+    {
+      "id": "fish-masala",
+      "name": "Fish Masala",
+      "categoryId": "north-indian-gravy",
+      "price": 299,
+      "veg": false,
+      "description": "Fish fillets simmered gently in a tangy masala.",
+      "image": "/images/dishes/fish-masala.svg",
+      "available": true,
+      "featured": false,
+      "order": 28,
+      "rating": 4,
+      "reviews": 194,
+      "discount": 10,
+      "tags": [
+        "bestseller"
+      ],
+      "spice": 2,
+      "sizes": [
+        {
+          "label": "Half",
+          "delta": -50
+        },
+        {
+          "label": "Full",
+          "delta": 0
+        }
+      ],
+      "prepTime": 18,
+      "calories": 410
+    },
+    {
+      "id": "kadai-prawn",
+      "name": "Kadai Prawn",
+      "categoryId": "north-indian-gravy",
+      "price": 299,
+      "veg": false,
+      "description": "Prawns tossed with capsicum and onion in kadai masala.",
+      "image": "/images/dishes/kadai-prawn.svg",
+      "available": true,
+      "featured": false,
+      "order": 29,
+      "rating": 4.9,
+      "reviews": 143,
+      "discount": 15,
+      "tags": [],
+      "spice": 2,
+      "sizes": [
+        {
+          "label": "Half",
+          "delta": -50
+        },
+        {
+          "label": "Full",
+          "delta": 0
+        }
+      ],
+      "prepTime": 15,
+      "calories": 239
+    },
+    {
+      "id": "kadai-fish",
+      "name": "Kadai Fish",
+      "categoryId": "north-indian-gravy",
+      "price": 299,
+      "veg": false,
+      "description": "Fish in a thick kadai gravy with toasted coriander.",
+      "image": "/images/dishes/kadai-fish.svg",
+      "available": true,
+      "featured": false,
+      "order": 30,
+      "rating": 4.5,
+      "reviews": 139,
+      "discount": 15,
+      "tags": [
+        "bestseller"
+      ],
+      "spice": 1,
+      "sizes": [
+        {
+          "label": "Half",
+          "delta": -50
+        },
+        {
+          "label": "Full",
+          "delta": 0
+        }
+      ],
+      "prepTime": 21,
+      "calories": 595
+    },
+    {
+      "id": "grill-full",
+      "name": "Grill Full",
+      "categoryId": "grill-tandoori-bbq",
+      "price": 500,
+      "veg": false,
+      "description": "A whole chicken grilled over charcoal, lemon and chutney.",
+      "image": "/images/dishes/grill-full.svg",
+      "available": true,
+      "featured": false,
+      "order": 31,
+      "rating": 4.2,
+      "reviews": 176,
+      "discount": 0,
+      "tags": [],
+      "spice": 2,
+      "sizes": [],
+      "prepTime": 20,
+      "calories": 272
+    },
+    {
+      "id": "grill-half",
+      "name": "Grill Half",
+      "categoryId": "grill-tandoori-bbq",
+      "price": 250,
+      "veg": false,
+      "description": "Half a charcoal-grilled chicken with mint chutney.",
+      "image": "/images/dishes/grill-half.svg",
+      "available": true,
+      "featured": false,
+      "order": 32,
+      "rating": 4.8,
+      "reviews": 32,
+      "discount": 0,
+      "tags": [],
+      "spice": 2,
+      "sizes": [],
+      "prepTime": 14,
+      "calories": 308
+    },
+    {
+      "id": "tandoori-full",
+      "name": "Tandoori Full",
+      "categoryId": "grill-tandoori-bbq",
+      "price": 500,
+      "veg": false,
+      "description": "Whole tandoori chicken with a smoky, blistered crust.",
+      "image": "/images/dishes/tandoori-full.svg",
+      "available": true,
+      "featured": false,
+      "order": 33,
+      "rating": 4.7,
+      "reviews": 61,
+      "discount": 0,
+      "tags": [],
+      "spice": 1,
+      "sizes": [],
+      "prepTime": 21,
+      "calories": 217
+    },
+    {
+      "id": "tandoori-half",
+      "name": "Tandoori Half",
+      "categoryId": "grill-tandoori-bbq",
+      "price": 250,
+      "veg": false,
+      "description": "Half tandoori chicken, yoghurt marinade, onion rings.",
+      "image": "/images/dishes/tandoori-half.svg",
+      "available": true,
+      "featured": false,
+      "order": 34,
+      "rating": 4.3,
+      "reviews": 97,
+      "discount": 0,
+      "tags": [],
+      "spice": 1,
+      "sizes": [],
+      "prepTime": 15,
+      "calories": 253
+    },
+    {
+      "id": "tandoori-quarter",
+      "name": "Tandoori Quarter",
+      "categoryId": "grill-tandoori-bbq",
+      "price": 130,
+      "veg": false,
+      "description": "A quarter portion — perfect for one.",
+      "image": "/images/dishes/tandoori-quarter.svg",
+      "available": true,
+      "featured": false,
+      "order": 35,
+      "rating": 4.8,
+      "reviews": 162,
+      "discount": 10,
+      "tags": [
+        "recommended"
+      ],
+      "spice": 0,
+      "sizes": [],
+      "prepTime": 16,
+      "calories": 198
+    },
+    {
+      "id": "bbq-full",
+      "name": "BBQ Full",
+      "categoryId": "grill-tandoori-bbq",
+      "price": 560,
+      "veg": false,
+      "description": "Whole chicken in a sticky, smoky barbecue glaze.",
+      "image": "/images/dishes/bbq-full.svg",
+      "available": true,
+      "featured": false,
+      "order": 36,
+      "rating": 4.6,
+      "reviews": 140,
+      "discount": 0,
+      "tags": [],
+      "spice": 2,
+      "sizes": [],
+      "prepTime": 22,
+      "calories": 596
+    },
+    {
+      "id": "bbq-half",
+      "name": "BBQ Half",
+      "categoryId": "grill-tandoori-bbq",
+      "price": 280,
+      "veg": false,
+      "description": "Half chicken, barbecue glaze, charred lemon.",
+      "image": "/images/dishes/bbq-half.svg",
+      "available": true,
+      "featured": false,
+      "order": 37,
+      "rating": 4.2,
+      "reviews": 176,
+      "discount": 0,
+      "tags": [],
+      "spice": 2,
+      "sizes": [],
+      "prepTime": 16,
+      "calories": 212
+    },
+    {
+      "id": "bbq-quarter",
+      "name": "BBQ Quarter",
+      "categoryId": "grill-tandoori-bbq",
+      "price": 140,
+      "veg": false,
+      "description": "Quarter BBQ chicken with extra glaze.",
+      "image": "/images/dishes/bbq-quarter.svg",
+      "available": true,
+      "featured": false,
+      "order": 38,
+      "rating": 4.5,
+      "reviews": 59,
+      "discount": 15,
+      "tags": [
+        "bestseller"
+      ],
+      "spice": 2,
+      "sizes": [],
+      "prepTime": 23,
+      "calories": 275
+    }
+  ],
+  "settings": {
+    "restaurantOpen": true,
+    "deliveryFee": 40,
+    "freeDeliveryAbove": 499,
+    "taxPercent": 5,
+    "phone": "+91 90000 00000",
+    "address": "SM Foods, Main Road, Hyderabad",
+    "hours": "11:00 AM – 11:30 PM, daily",
+    "announcement": "Free delivery on orders above ₹499 · Freshly cooked to order",
+    "outlet": "jubilee-hills",
+    "packingFee": 0,
+    "minOrder": 99,
+    "deliveryRadius": "8 km",
+    "email": "hello@smfoods.in",
+    "about": "SM Foods started with a single clay tandoor and a short menu of breads and curries. Today three kitchens across Hyderabad cook the same recipes to order — no reheating, no shortcuts."
+  },
+  "addons": [
+    {
+      "id": "extra-raita",
+      "label": "Extra raita",
+      "price": 30
+    },
+    {
+      "id": "extra-gravy",
+      "label": "Extra gravy",
+      "price": 40
+    },
+    {
+      "id": "green-salad",
+      "label": "Green salad",
+      "price": 25
+    },
+    {
+      "id": "extra-butter",
+      "label": "Extra butter",
+      "price": 15
+    },
+    {
+      "id": "add-cheese",
+      "label": "Add cheese",
+      "price": 35
+    },
+    {
+      "id": "mint-chutney",
+      "label": "Mint chutney",
+      "price": 20
+    }
+  ],
+  "coupons": [
+    {
+      "code": "WELCOME50",
+      "type": "percent",
+      "value": 50,
+      "maxDiscount": 150,
+      "minOrder": 299,
+      "active": true,
+      "expiresAt": "2027-12-31",
+      "description": "50% off your first order, up to ₹150"
+    },
+    {
+      "code": "SM100",
+      "type": "flat",
+      "value": 100,
+      "maxDiscount": 100,
+      "minOrder": 599,
+      "active": true,
+      "expiresAt": "2027-12-31",
+      "description": "Flat ₹100 off orders above ₹599"
+    },
+    {
+      "code": "FEAST20",
+      "type": "percent",
+      "value": 20,
+      "maxDiscount": 200,
+      "minOrder": 399,
+      "active": true,
+      "expiresAt": "2027-12-31",
+      "description": "20% off the feast, up to ₹200"
+    },
+    {
+      "code": "BIRYANI10",
+      "type": "percent",
+      "value": 10,
+      "maxDiscount": 120,
+      "minOrder": 249,
+      "active": true,
+      "expiresAt": "2027-06-30",
+      "description": "10% off, up to ₹120"
+    }
+  ],
+  "outlets": [
+    {
+      "id": "jubilee-hills",
+      "name": "SM Foods — Jubilee Hills",
+      "area": "Jubilee Hills",
+      "image": "/images/hero.jpg",
+      "rating": 4.7,
+      "reviews": 821,
+      "deliveryTime": "25–30 min",
+      "deliveryFee": 40,
+      "cuisines": [
+        "North Indian",
+        "Tandoori",
+        "Chinese"
+      ],
+      "offer": "Flat ₹100 off above ₹599",
+      "open": true,
+      "address": "Road No. 36, Jubilee Hills, Hyderabad",
+      "phone": "+91 90000 00001",
+      "hours": "11:00 AM – 11:30 PM"
+    },
+    {
+      "id": "gachibowli",
+      "name": "SM Foods — Gachibowli",
+      "area": "Gachibowli",
+      "image": "/images/tandoori.jpg",
+      "rating": 4.5,
+      "reviews": 612,
+      "deliveryTime": "30–35 min",
+      "deliveryFee": 35,
+      "cuisines": [
+        "Tandoori",
+        "BBQ",
+        "North Indian"
+      ],
+      "offer": "20% off with FEAST20",
+      "open": true,
+      "address": "Plot 12, DLF Cyber City, Gachibowli",
+      "phone": "+91 90000 00002",
+      "hours": "11:00 AM – 11:00 PM"
+    },
+    {
+      "id": "madhapur",
+      "name": "SM Foods — Madhapur",
+      "area": "Madhapur",
+      "image": "/images/gravy.jpg",
+      "rating": 4.6,
+      "reviews": 934,
+      "deliveryTime": "20–25 min",
+      "deliveryFee": 45,
+      "cuisines": [
+        "North Indian",
+        "Chinese",
+        "Breads"
+      ],
+      "offer": "Free delivery above ₹499",
+      "open": true,
+      "address": "Ayyappa Society, Madhapur, Hyderabad",
+      "phone": "+91 90000 00003",
+      "hours": "11:30 AM – 12:00 AM"
+    },
+    {
+      "id": "banjara-hills",
+      "name": "SM Foods — Banjara Hills",
+      "area": "Banjara Hills",
+      "image": "/images/breads.jpg",
+      "rating": 4.4,
+      "reviews": 388,
+      "deliveryTime": "35–40 min",
+      "deliveryFee": 30,
+      "cuisines": [
+        "Breads",
+        "Grill",
+        "Desserts"
+      ],
+      "offer": "Flat ₹100 off above ₹599",
+      "open": false,
+      "address": "Road No. 12, Banjara Hills, Hyderabad",
+      "phone": "+91 90000 00004",
+      "hours": "12:00 PM – 11:00 PM"
+    }
+  ],
+  "partners": [
+    {
+      "id": "ravi-kumar",
+      "name": "Ravi Kumar",
+      "email": "ravi@smfoods.in",
+      "phone": "+91 90000 11111",
+      "vehicle": "Bike · TS09 AB 1234",
+      "rating": 4.8,
+      "status": "available",
+      "passwordHash": "f1316482eac2e715ee8c12cdd39f8bf6:b2b193da70da3bbb4a9a53f70abc3c8dc8adbee9744159d9ecdeb8cc80efaa8e"
+    },
+    {
+      "id": "anil-reddy",
+      "name": "Anil Reddy",
+      "email": "anil@smfoods.in",
+      "phone": "+91 90000 22222",
+      "vehicle": "Scooter · TS10 CD 5678",
+      "rating": 4.6,
+      "status": "available",
+      "passwordHash": "0b52e7b40abe4b3a8e6d7612ec4a1802:c1c068c202cb229d282924540bfb82931d9b391ebc6446af1c915a0e446cd99a"
+    },
+    {
+      "id": "suresh-babu",
+      "name": "Suresh Babu",
+      "email": "suresh@smfoods.in",
+      "phone": "+91 90000 33333",
+      "vehicle": "Bike · TS11 EF 9012",
+      "rating": 4.7,
+      "status": "off",
+      "passwordHash": "61adb86233182c805d9a12701f24401a:d20d432c84c7ec502aba4e93491069c492d0b45096a9a6ae93df91d6ea92f206"
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "t1",
+      "name": "Sneha R.",
+      "rating": 5,
+      "text": "The butter chicken and garlic naan arrived hot and the gravy was still bubbling. Best in Jubilee Hills.",
+      "area": "Jubilee Hills"
+    },
+    {
+      "id": "t2",
+      "name": "Karthik M.",
+      "rating": 5,
+      "text": "Ordered the tandoori full for a family dinner. Charred perfectly, and the free delivery over ₹499 is a win.",
+      "area": "Madhapur"
+    },
+    {
+      "id": "t3",
+      "name": "Ayesha K.",
+      "rating": 4,
+      "text": "Paneer butter masala with kulcha is my weekly order now. Packaging is neat and never leaks.",
+      "area": "Gachibowli"
+    },
+    {
+      "id": "t4",
+      "name": "Vikram S.",
+      "rating": 5,
+      "text": "Fried rice at 11 pm that still tastes wok-fresh. Tracking is accurate to the minute.",
+      "area": "Banjara Hills"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "veg-fried-rice-or-noodles-r1",
+      "productId": "veg-fried-rice-or-noodles",
+      "name": "Ayesha K.",
+      "rating": 4,
+      "comment": "Lovely flavour. Would have liked a little more gravy, but no complaints.",
+      "at": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "id": "veg-fried-rice-or-noodles-r2",
+      "productId": "veg-fried-rice-or-noodles",
+      "name": "Vikram S.",
+      "rating": 5,
+      "comment": "Fresh, not oily at all. This is my go-to order now.",
+      "at": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "id": "veg-fried-rice-or-noodles-r3",
+      "productId": "veg-fried-rice-or-noodles",
+      "name": "Priya N.",
+      "rating": 4,
+      "comment": "Good value for the price and delivery was quicker than promised.",
+      "at": "2026-10-27T00:00:00.000Z"
+    },
+    {
+      "id": "paneer-fried-rice-or-noodles-r1",
+      "productId": "paneer-fried-rice-or-noodles",
+      "name": "Priya N.",
+      "rating": 4,
+      "comment": "Good value for the price and delivery was quicker than promised.",
+      "at": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "id": "paneer-fried-rice-or-noodles-r2",
+      "productId": "paneer-fried-rice-or-noodles",
+      "name": "Sneha R.",
+      "rating": 5,
+      "comment": "Came hot, packed well and tasted exactly like a home-style feast.",
+      "at": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "id": "paneer-fried-rice-or-noodles-r3",
+      "productId": "paneer-fried-rice-or-noodles",
+      "name": "Karthik M.",
+      "rating": 5,
+      "comment": "Generous portion and the spice level was spot on. Ordered again the next day.",
+      "at": "2026-10-27T00:00:00.000Z"
+    },
+    {
+      "id": "mushroom-fried-rice-or-noodles-r1",
+      "productId": "mushroom-fried-rice-or-noodles",
+      "name": "Vikram S.",
+      "rating": 5,
+      "comment": "Fresh, not oily at all. This is my go-to order now.",
+      "at": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "id": "mushroom-fried-rice-or-noodles-r2",
+      "productId": "mushroom-fried-rice-or-noodles",
+      "name": "Priya N.",
+      "rating": 4,
+      "comment": "Good value for the price and delivery was quicker than promised.",
+      "at": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "id": "mushroom-fried-rice-or-noodles-r3",
+      "productId": "mushroom-fried-rice-or-noodles",
+      "name": "Sneha R.",
+      "rating": 5,
+      "comment": "Came hot, packed well and tasted exactly like a home-style feast.",
+      "at": "2026-10-27T00:00:00.000Z"
+    },
+    {
+      "id": "gobi-fried-rice-or-noodles-r1",
+      "productId": "gobi-fried-rice-or-noodles",
+      "name": "Priya N.",
+      "rating": 4,
+      "comment": "Good value for the price and delivery was quicker than promised.",
+      "at": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "id": "gobi-fried-rice-or-noodles-r2",
+      "productId": "gobi-fried-rice-or-noodles",
+      "name": "Sneha R.",
+      "rating": 5,
+      "comment": "Came hot, packed well and tasted exactly like a home-style feast.",
+      "at": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "id": "gobi-fried-rice-or-noodles-r3",
+      "productId": "gobi-fried-rice-or-noodles",
+      "name": "Karthik M.",
+      "rating": 5,
+      "comment": "Generous portion and the spice level was spot on. Ordered again the next day.",
+      "at": "2026-10-27T00:00:00.000Z"
+    },
+    {
+      "id": "egg-fried-rice-or-noodles-r1",
+      "productId": "egg-fried-rice-or-noodles",
+      "name": "Sneha R.",
+      "rating": 5,
+      "comment": "Came hot, packed well and tasted exactly like a home-style feast.",
+      "at": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "id": "egg-fried-rice-or-noodles-r2",
+      "productId": "egg-fried-rice-or-noodles",
+      "name": "Karthik M.",
+      "rating": 5,
+      "comment": "Generous portion and the spice level was spot on. Ordered again the next day.",
+      "at": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "id": "egg-fried-rice-or-noodles-r3",
+      "productId": "egg-fried-rice-or-noodles",
+      "name": "Ayesha K.",
+      "rating": 4,
+      "comment": "Lovely flavour. Would have liked a little more gravy, but no complaints.",
+      "at": "2026-10-27T00:00:00.000Z"
+    },
+    {
+      "id": "chicken-fried-rice-or-noodles-r1",
+      "productId": "chicken-fried-rice-or-noodles",
+      "name": "Karthik M.",
+      "rating": 5,
+      "comment": "Generous portion and the spice level was spot on. Ordered again the next day.",
+      "at": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "id": "chicken-fried-rice-or-noodles-r2",
+      "productId": "chicken-fried-rice-or-noodles",
+      "name": "Ayesha K.",
+      "rating": 4,
+      "comment": "Lovely flavour. Would have liked a little more gravy, but no complaints.",
+      "at": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "id": "chicken-fried-rice-or-noodles-r3",
+      "productId": "chicken-fried-rice-or-noodles",
+      "name": "Vikram S.",
+      "rating": 5,
+      "comment": "Fresh, not oily at all. This is my go-to order now.",
+      "at": "2026-10-27T00:00:00.000Z"
+    },
+    {
+      "id": "veg-mix-fried-rice-or-noodles-r1",
+      "productId": "veg-mix-fried-rice-or-noodles",
+      "name": "Karthik M.",
+      "rating": 5,
+      "comment": "Generous portion and the spice level was spot on. Ordered again the next day.",
+      "at": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "id": "veg-mix-fried-rice-or-noodles-r2",
+      "productId": "veg-mix-fried-rice-or-noodles",
+      "name": "Ayesha K.",
+      "rating": 4,
+      "comment": "Lovely flavour. Would have liked a little more gravy, but no complaints.",
+      "at": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "id": "veg-mix-fried-rice-or-noodles-r3",
+      "productId": "veg-mix-fried-rice-or-noodles",
+      "name": "Vikram S.",
+      "rating": 5,
+      "comment": "Fresh, not oily at all. This is my go-to order now.",
+      "at": "2026-10-27T00:00:00.000Z"
+    },
+    {
+      "id": "tandoori-roti-r1",
+      "productId": "tandoori-roti",
+      "name": "Priya N.",
+      "rating": 4,
+      "comment": "Good value for the price and delivery was quicker than promised.",
+      "at": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "id": "tandoori-roti-r2",
+      "productId": "tandoori-roti",
+      "name": "Sneha R.",
+      "rating": 5,
+      "comment": "Came hot, packed well and tasted exactly like a home-style feast.",
+      "at": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "id": "tandoori-roti-r3",
+      "productId": "tandoori-roti",
+      "name": "Karthik M.",
+      "rating": 5,
+      "comment": "Generous portion and the spice level was spot on. Ordered again the next day.",
+      "at": "2026-10-27T00:00:00.000Z"
+    },
+    {
+      "id": "butter-roti-r1",
+      "productId": "butter-roti",
+      "name": "Karthik M.",
+      "rating": 5,
+      "comment": "Generous portion and the spice level was spot on. Ordered again the next day.",
+      "at": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "id": "butter-roti-r2",
+      "productId": "butter-roti",
+      "name": "Ayesha K.",
+      "rating": 4,
+      "comment": "Lovely flavour. Would have liked a little more gravy, but no complaints.",
+      "at": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "id": "butter-roti-r3",
+      "productId": "butter-roti",
+      "name": "Vikram S.",
+      "rating": 5,
+      "comment": "Fresh, not oily at all. This is my go-to order now.",
+      "at": "2026-10-27T00:00:00.000Z"
+    },
+    {
+      "id": "plain-naan-r1",
+      "productId": "plain-naan",
+      "name": "Vikram S.",
+      "rating": 5,
+      "comment": "Fresh, not oily at all. This is my go-to order now.",
+      "at": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "id": "plain-naan-r2",
+      "productId": "plain-naan",
+      "name": "Priya N.",
+      "rating": 4,
+      "comment": "Good value for the price and delivery was quicker than promised.",
+      "at": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "id": "plain-naan-r3",
+      "productId": "plain-naan",
+      "name": "Sneha R.",
+      "rating": 5,
+      "comment": "Came hot, packed well and tasted exactly like a home-style feast.",
+      "at": "2026-10-27T00:00:00.000Z"
+    },
+    {
+      "id": "butter-naan-r1",
+      "productId": "butter-naan",
+      "name": "Ayesha K.",
+      "rating": 4,
+      "comment": "Lovely flavour. Would have liked a little more gravy, but no complaints.",
+      "at": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "id": "butter-naan-r2",
+      "productId": "butter-naan",
+      "name": "Vikram S.",
+      "rating": 5,
+      "comment": "Fresh, not oily at all. This is my go-to order now.",
+      "at": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "id": "butter-naan-r3",
+      "productId": "butter-naan",
+      "name": "Priya N.",
+      "rating": 4,
+      "comment": "Good value for the price and delivery was quicker than promised.",
+      "at": "2026-10-27T00:00:00.000Z"
+    },
+    {
+      "id": "garlic-naan-r1",
+      "productId": "garlic-naan",
+      "name": "Sneha R.",
+      "rating": 5,
+      "comment": "Came hot, packed well and tasted exactly like a home-style feast.",
+      "at": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "id": "garlic-naan-r2",
+      "productId": "garlic-naan",
+      "name": "Karthik M.",
+      "rating": 5,
+      "comment": "Generous portion and the spice level was spot on. Ordered again the next day.",
+      "at": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "id": "garlic-naan-r3",
+      "productId": "garlic-naan",
+      "name": "Ayesha K.",
+      "rating": 4,
+      "comment": "Lovely flavour. Would have liked a little more gravy, but no complaints.",
+      "at": "2026-10-27T00:00:00.000Z"
+    },
+    {
+      "id": "cheese-garlic-naan-r1",
+      "productId": "cheese-garlic-naan",
+      "name": "Karthik M.",
+      "rating": 5,
+      "comment": "Generous portion and the spice level was spot on. Ordered again the next day.",
+      "at": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "id": "cheese-garlic-naan-r2",
+      "productId": "cheese-garlic-naan",
+      "name": "Ayesha K.",
+      "rating": 4,
+      "comment": "Lovely flavour. Would have liked a little more gravy, but no complaints.",
+      "at": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "id": "cheese-garlic-naan-r3",
+      "productId": "cheese-garlic-naan",
+      "name": "Vikram S.",
+      "rating": 5,
+      "comment": "Fresh, not oily at all. This is my go-to order now.",
+      "at": "2026-10-27T00:00:00.000Z"
+    },
+    {
+      "id": "kulcha-r1",
+      "productId": "kulcha",
+      "name": "Vikram S.",
+      "rating": 5,
+      "comment": "Fresh, not oily at all. This is my go-to order now.",
+      "at": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "id": "kulcha-r2",
+      "productId": "kulcha",
+      "name": "Priya N.",
+      "rating": 4,
+      "comment": "Good value for the price and delivery was quicker than promised.",
+      "at": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "id": "kulcha-r3",
+      "productId": "kulcha",
+      "name": "Sneha R.",
+      "rating": 5,
+      "comment": "Came hot, packed well and tasted exactly like a home-style feast.",
+      "at": "2026-10-27T00:00:00.000Z"
+    },
+    {
+      "id": "butter-kulcha-r1",
+      "productId": "butter-kulcha",
+      "name": "Ayesha K.",
+      "rating": 4,
+      "comment": "Lovely flavour. Would have liked a little more gravy, but no complaints.",
+      "at": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "id": "butter-kulcha-r2",
+      "productId": "butter-kulcha",
+      "name": "Vikram S.",
+      "rating": 5,
+      "comment": "Fresh, not oily at all. This is my go-to order now.",
+      "at": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "id": "butter-kulcha-r3",
+      "productId": "butter-kulcha",
+      "name": "Priya N.",
+      "rating": 4,
+      "comment": "Good value for the price and delivery was quicker than promised.",
+      "at": "2026-10-27T00:00:00.000Z"
+    },
+    {
+      "id": "paneer-kulcha-r1",
+      "productId": "paneer-kulcha",
+      "name": "Karthik M.",
+      "rating": 5,
+      "comment": "Generous portion and the spice level was spot on. Ordered again the next day.",
+      "at": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "id": "paneer-kulcha-r2",
+      "productId": "paneer-kulcha",
+      "name": "Ayesha K.",
+      "rating": 4,
+      "comment": "Lovely flavour. Would have liked a little more gravy, but no complaints.",
+      "at": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "id": "paneer-kulcha-r3",
+      "productId": "paneer-kulcha",
+      "name": "Vikram S.",
+      "rating": 5,
+      "comment": "Fresh, not oily at all. This is my go-to order now.",
+      "at": "2026-10-27T00:00:00.000Z"
+    },
+    {
+      "id": "paneer-butter-masala-r1",
+      "productId": "paneer-butter-masala",
+      "name": "Priya N.",
+      "rating": 4,
+      "comment": "Good value for the price and delivery was quicker than promised.",
+      "at": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "id": "paneer-butter-masala-r2",
+      "productId": "paneer-butter-masala",
+      "name": "Sneha R.",
+      "rating": 5,
+      "comment": "Came hot, packed well and tasted exactly like a home-style feast.",
+      "at": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "id": "paneer-butter-masala-r3",
+      "productId": "paneer-butter-masala",
+      "name": "Karthik M.",
+      "rating": 5,
+      "comment": "Generous portion and the spice level was spot on. Ordered again the next day.",
+      "at": "2026-10-27T00:00:00.000Z"
+    },
+    {
+      "id": "shahi-paneer-r1",
+      "productId": "shahi-paneer",
+      "name": "Priya N.",
+      "rating": 4,
+      "comment": "Good value for the price and delivery was quicker than promised.",
+      "at": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "id": "shahi-paneer-r2",
+      "productId": "shahi-paneer",
+      "name": "Sneha R.",
+      "rating": 5,
+      "comment": "Came hot, packed well and tasted exactly like a home-style feast.",
+      "at": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "id": "shahi-paneer-r3",
+      "productId": "shahi-paneer",
+      "name": "Karthik M.",
+      "rating": 5,
+      "comment": "Generous portion and the spice level was spot on. Ordered again the next day.",
+      "at": "2026-10-27T00:00:00.000Z"
+    },
+    {
+      "id": "palak-paneer-r1",
+      "productId": "palak-paneer",
+      "name": "Vikram S.",
+      "rating": 5,
+      "comment": "Fresh, not oily at all. This is my go-to order now.",
+      "at": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "id": "palak-paneer-r2",
+      "productId": "palak-paneer",
+      "name": "Priya N.",
+      "rating": 4,
+      "comment": "Good value for the price and delivery was quicker than promised.",
+      "at": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "id": "palak-paneer-r3",
+      "productId": "palak-paneer",
+      "name": "Sneha R.",
+      "rating": 5,
+      "comment": "Came hot, packed well and tasted exactly like a home-style feast.",
+      "at": "2026-10-27T00:00:00.000Z"
+    },
+    {
+      "id": "paneer-tikka-masala-r1",
+      "productId": "paneer-tikka-masala",
+      "name": "Ayesha K.",
+      "rating": 4,
+      "comment": "Lovely flavour. Would have liked a little more gravy, but no complaints.",
+      "at": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "id": "paneer-tikka-masala-r2",
+      "productId": "paneer-tikka-masala",
+      "name": "Vikram S.",
+      "rating": 5,
+      "comment": "Fresh, not oily at all. This is my go-to order now.",
+      "at": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "id": "paneer-tikka-masala-r3",
+      "productId": "paneer-tikka-masala",
+      "name": "Priya N.",
+      "rating": 4,
+      "comment": "Good value for the price and delivery was quicker than promised.",
+      "at": "2026-10-27T00:00:00.000Z"
+    },
+    {
+      "id": "kadai-paneer-r1",
+      "productId": "kadai-paneer",
+      "name": "Sneha R.",
+      "rating": 5,
+      "comment": "Came hot, packed well and tasted exactly like a home-style feast.",
+      "at": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "id": "kadai-paneer-r2",
+      "productId": "kadai-paneer",
+      "name": "Karthik M.",
+      "rating": 5,
+      "comment": "Generous portion and the spice level was spot on. Ordered again the next day.",
+      "at": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "id": "kadai-paneer-r3",
+      "productId": "kadai-paneer",
+      "name": "Ayesha K.",
+      "rating": 4,
+      "comment": "Lovely flavour. Would have liked a little more gravy, but no complaints.",
+      "at": "2026-10-27T00:00:00.000Z"
+    },
+    {
+      "id": "mushroom-masala-r1",
+      "productId": "mushroom-masala",
+      "name": "Sneha R.",
+      "rating": 5,
+      "comment": "Came hot, packed well and tasted exactly like a home-style feast.",
+      "at": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "id": "mushroom-masala-r2",
+      "productId": "mushroom-masala",
+      "name": "Karthik M.",
+      "rating": 5,
+      "comment": "Generous portion and the spice level was spot on. Ordered again the next day.",
+      "at": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "id": "mushroom-masala-r3",
+      "productId": "mushroom-masala",
+      "name": "Ayesha K.",
+      "rating": 4,
+      "comment": "Lovely flavour. Would have liked a little more gravy, but no complaints.",
+      "at": "2026-10-27T00:00:00.000Z"
+    },
+    {
+      "id": "butter-chicken-masala-r1",
+      "productId": "butter-chicken-masala",
+      "name": "Priya N.",
+      "rating": 4,
+      "comment": "Good value for the price and delivery was quicker than promised.",
+      "at": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "id": "butter-chicken-masala-r2",
+      "productId": "butter-chicken-masala",
+      "name": "Sneha R.",
+      "rating": 5,
+      "comment": "Came hot, packed well and tasted exactly like a home-style feast.",
+      "at": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "id": "butter-chicken-masala-r3",
+      "productId": "butter-chicken-masala",
+      "name": "Karthik M.",
+      "rating": 5,
+      "comment": "Generous portion and the spice level was spot on. Ordered again the next day.",
+      "at": "2026-10-27T00:00:00.000Z"
+    },
+    {
+      "id": "chicken-tikka-masala-r1",
+      "productId": "chicken-tikka-masala",
+      "name": "Priya N.",
+      "rating": 4,
+      "comment": "Good value for the price and delivery was quicker than promised.",
+      "at": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "id": "chicken-tikka-masala-r2",
+      "productId": "chicken-tikka-masala",
+      "name": "Sneha R.",
+      "rating": 5,
+      "comment": "Came hot, packed well and tasted exactly like a home-style feast.",
+      "at": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "id": "chicken-tikka-masala-r3",
+      "productId": "chicken-tikka-masala",
+      "name": "Karthik M.",
+      "rating": 5,
+      "comment": "Generous portion and the spice level was spot on. Ordered again the next day.",
+      "at": "2026-10-27T00:00:00.000Z"
+    },
+    {
+      "id": "kadai-chicken-r1",
+      "productId": "kadai-chicken",
+      "name": "Sneha R.",
+      "rating": 5,
+      "comment": "Came hot, packed well and tasted exactly like a home-style feast.",
+      "at": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "id": "kadai-chicken-r2",
+      "productId": "kadai-chicken",
+      "name": "Karthik M.",
+      "rating": 5,
+      "comment": "Generous portion and the spice level was spot on. Ordered again the next day.",
+      "at": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "id": "kadai-chicken-r3",
+      "productId": "kadai-chicken",
+      "name": "Ayesha K.",
+      "rating": 4,
+      "comment": "Lovely flavour. Would have liked a little more gravy, but no complaints.",
+      "at": "2026-10-27T00:00:00.000Z"
+    },
+    {
+      "id": "chicken-masala-r1",
+      "productId": "chicken-masala",
+      "name": "Priya N.",
+      "rating": 4,
+      "comment": "Good value for the price and delivery was quicker than promised.",
+      "at": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "id": "chicken-masala-r2",
+      "productId": "chicken-masala",
+      "name": "Sneha R.",
+      "rating": 5,
+      "comment": "Came hot, packed well and tasted exactly like a home-style feast.",
+      "at": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "id": "chicken-masala-r3",
+      "productId": "chicken-masala",
+      "name": "Karthik M.",
+      "rating": 5,
+      "comment": "Generous portion and the spice level was spot on. Ordered again the next day.",
+      "at": "2026-10-27T00:00:00.000Z"
+    },
+    {
+      "id": "prawn-masala-r1",
+      "productId": "prawn-masala",
+      "name": "Sneha R.",
+      "rating": 5,
+      "comment": "Came hot, packed well and tasted exactly like a home-style feast.",
+      "at": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "id": "prawn-masala-r2",
+      "productId": "prawn-masala",
+      "name": "Karthik M.",
+      "rating": 5,
+      "comment": "Generous portion and the spice level was spot on. Ordered again the next day.",
+      "at": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "id": "prawn-masala-r3",
+      "productId": "prawn-masala",
+      "name": "Ayesha K.",
+      "rating": 4,
+      "comment": "Lovely flavour. Would have liked a little more gravy, but no complaints.",
+      "at": "2026-10-27T00:00:00.000Z"
+    },
+    {
+      "id": "fish-masala-r1",
+      "productId": "fish-masala",
+      "name": "Sneha R.",
+      "rating": 5,
+      "comment": "Came hot, packed well and tasted exactly like a home-style feast.",
+      "at": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "id": "fish-masala-r2",
+      "productId": "fish-masala",
+      "name": "Karthik M.",
+      "rating": 5,
+      "comment": "Generous portion and the spice level was spot on. Ordered again the next day.",
+      "at": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "id": "fish-masala-r3",
+      "productId": "fish-masala",
+      "name": "Ayesha K.",
+      "rating": 4,
+      "comment": "Lovely flavour. Would have liked a little more gravy, but no complaints.",
+      "at": "2026-10-27T00:00:00.000Z"
+    },
+    {
+      "id": "kadai-prawn-r1",
+      "productId": "kadai-prawn",
+      "name": "Priya N.",
+      "rating": 4,
+      "comment": "Good value for the price and delivery was quicker than promised.",
+      "at": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "id": "kadai-prawn-r2",
+      "productId": "kadai-prawn",
+      "name": "Sneha R.",
+      "rating": 5,
+      "comment": "Came hot, packed well and tasted exactly like a home-style feast.",
+      "at": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "id": "kadai-prawn-r3",
+      "productId": "kadai-prawn",
+      "name": "Karthik M.",
+      "rating": 5,
+      "comment": "Generous portion and the spice level was spot on. Ordered again the next day.",
+      "at": "2026-10-27T00:00:00.000Z"
+    },
+    {
+      "id": "kadai-fish-r1",
+      "productId": "kadai-fish",
+      "name": "Sneha R.",
+      "rating": 5,
+      "comment": "Came hot, packed well and tasted exactly like a home-style feast.",
+      "at": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "id": "kadai-fish-r2",
+      "productId": "kadai-fish",
+      "name": "Karthik M.",
+      "rating": 5,
+      "comment": "Generous portion and the spice level was spot on. Ordered again the next day.",
+      "at": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "id": "kadai-fish-r3",
+      "productId": "kadai-fish",
+      "name": "Ayesha K.",
+      "rating": 4,
+      "comment": "Lovely flavour. Would have liked a little more gravy, but no complaints.",
+      "at": "2026-10-27T00:00:00.000Z"
+    },
+    {
+      "id": "grill-full-r1",
+      "productId": "grill-full",
+      "name": "Ayesha K.",
+      "rating": 4,
+      "comment": "Lovely flavour. Would have liked a little more gravy, but no complaints.",
+      "at": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "id": "grill-full-r2",
+      "productId": "grill-full",
+      "name": "Vikram S.",
+      "rating": 5,
+      "comment": "Fresh, not oily at all. This is my go-to order now.",
+      "at": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "id": "grill-full-r3",
+      "productId": "grill-full",
+      "name": "Priya N.",
+      "rating": 4,
+      "comment": "Good value for the price and delivery was quicker than promised.",
+      "at": "2026-10-27T00:00:00.000Z"
+    },
+    {
+      "id": "grill-half-r1",
+      "productId": "grill-half",
+      "name": "Vikram S.",
+      "rating": 5,
+      "comment": "Fresh, not oily at all. This is my go-to order now.",
+      "at": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "id": "grill-half-r2",
+      "productId": "grill-half",
+      "name": "Priya N.",
+      "rating": 4,
+      "comment": "Good value for the price and delivery was quicker than promised.",
+      "at": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "id": "grill-half-r3",
+      "productId": "grill-half",
+      "name": "Sneha R.",
+      "rating": 5,
+      "comment": "Came hot, packed well and tasted exactly like a home-style feast.",
+      "at": "2026-10-27T00:00:00.000Z"
+    },
+    {
+      "id": "tandoori-full-r1",
+      "productId": "tandoori-full",
+      "name": "Ayesha K.",
+      "rating": 4,
+      "comment": "Lovely flavour. Would have liked a little more gravy, but no complaints.",
+      "at": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "id": "tandoori-full-r2",
+      "productId": "tandoori-full",
+      "name": "Vikram S.",
+      "rating": 5,
+      "comment": "Fresh, not oily at all. This is my go-to order now.",
+      "at": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "id": "tandoori-full-r3",
+      "productId": "tandoori-full",
+      "name": "Priya N.",
+      "rating": 4,
+      "comment": "Good value for the price and delivery was quicker than promised.",
+      "at": "2026-10-27T00:00:00.000Z"
+    },
+    {
+      "id": "tandoori-half-r1",
+      "productId": "tandoori-half",
+      "name": "Vikram S.",
+      "rating": 5,
+      "comment": "Fresh, not oily at all. This is my go-to order now.",
+      "at": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "id": "tandoori-half-r2",
+      "productId": "tandoori-half",
+      "name": "Priya N.",
+      "rating": 4,
+      "comment": "Good value for the price and delivery was quicker than promised.",
+      "at": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "id": "tandoori-half-r3",
+      "productId": "tandoori-half",
+      "name": "Sneha R.",
+      "rating": 5,
+      "comment": "Came hot, packed well and tasted exactly like a home-style feast.",
+      "at": "2026-10-27T00:00:00.000Z"
+    },
+    {
+      "id": "tandoori-quarter-r1",
+      "productId": "tandoori-quarter",
+      "name": "Vikram S.",
+      "rating": 5,
+      "comment": "Fresh, not oily at all. This is my go-to order now.",
+      "at": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "id": "tandoori-quarter-r2",
+      "productId": "tandoori-quarter",
+      "name": "Priya N.",
+      "rating": 4,
+      "comment": "Good value for the price and delivery was quicker than promised.",
+      "at": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "id": "tandoori-quarter-r3",
+      "productId": "tandoori-quarter",
+      "name": "Sneha R.",
+      "rating": 5,
+      "comment": "Came hot, packed well and tasted exactly like a home-style feast.",
+      "at": "2026-10-27T00:00:00.000Z"
+    },
+    {
+      "id": "bbq-full-r1",
+      "productId": "bbq-full",
+      "name": "Karthik M.",
+      "rating": 5,
+      "comment": "Generous portion and the spice level was spot on. Ordered again the next day.",
+      "at": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "id": "bbq-full-r2",
+      "productId": "bbq-full",
+      "name": "Ayesha K.",
+      "rating": 4,
+      "comment": "Lovely flavour. Would have liked a little more gravy, but no complaints.",
+      "at": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "id": "bbq-full-r3",
+      "productId": "bbq-full",
+      "name": "Vikram S.",
+      "rating": 5,
+      "comment": "Fresh, not oily at all. This is my go-to order now.",
+      "at": "2026-10-27T00:00:00.000Z"
+    },
+    {
+      "id": "bbq-half-r1",
+      "productId": "bbq-half",
+      "name": "Ayesha K.",
+      "rating": 4,
+      "comment": "Lovely flavour. Would have liked a little more gravy, but no complaints.",
+      "at": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "id": "bbq-half-r2",
+      "productId": "bbq-half",
+      "name": "Vikram S.",
+      "rating": 5,
+      "comment": "Fresh, not oily at all. This is my go-to order now.",
+      "at": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "id": "bbq-half-r3",
+      "productId": "bbq-half",
+      "name": "Priya N.",
+      "rating": 4,
+      "comment": "Good value for the price and delivery was quicker than promised.",
+      "at": "2026-10-27T00:00:00.000Z"
+    },
+    {
+      "id": "bbq-quarter-r1",
+      "productId": "bbq-quarter",
+      "name": "Sneha R.",
+      "rating": 5,
+      "comment": "Came hot, packed well and tasted exactly like a home-style feast.",
+      "at": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "id": "bbq-quarter-r2",
+      "productId": "bbq-quarter",
+      "name": "Karthik M.",
+      "rating": 5,
+      "comment": "Generous portion and the spice level was spot on. Ordered again the next day.",
+      "at": "2026-10-30T00:00:00.000Z"
+    },
+    {
+      "id": "bbq-quarter-r3",
+      "productId": "bbq-quarter",
+      "name": "Ayesha K.",
+      "rating": 4,
+      "comment": "Lovely flavour. Would have liked a little more gravy, but no complaints.",
+      "at": "2026-10-27T00:00:00.000Z"
+    }
+  ],
+  "users": [
+    {
+      "id": "u-8346235a",
+      "name": "shasteyogesh",
+      "email": "shasteyogesh@gmail.com",
+      "phone": "8838026509",
+      "passwordHash": "51e5caa17e8139487c721d422d748f55:c3351b0d9cd20d84c34355fe09cd4ff8a892b357c3b62ff9c6867ec49e406af5",
+      "blocked": false,
+      "addresses": [],
+      "wishlist": [],
+      "createdAt": "2026-12-02T11:52:33.657Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": "8ca3a789-33d3-4cc5-992e-6b1b36a44301",
+      "orderNo": "SM20261202-93B7",
+      "customerId": "",
+      "items": [
+        {
+          "productId": "fish-masala",
+          "name": "Fish Masala",
+          "image": "/images/dishes/fish-masala.svg",
+          "veg": false,
+          "size": "",
+          "addons": [],
+          "note": "",
+          "unitPrice": 299,
+          "price": 299,
+          "qty": 1,
+          "lineTotal": 299
+        }
+      ],
+      "subtotal": 299,
+      "discount": 0,
+      "coupon": null,
+      "deliveryFee": 40,
+      "tax": 14.95,
+      "total": 353.95,
+      "customer": {
+        "name": "fdgdfgdfg",
+        "phone": "8838026250",
+        "email": "Shasteyogesh@gmail.com",
+        "address": "23 fgdfgfd",
+        "notes": ""
+      },
+      "address": {
+        "label": "Home",
+        "line": "23 fgdfgfd",
+        "area": "gdgdf",
+        "city": "Hyderabad",
+        "pincode": "fdgfdg"
+      },
+      "outletId": "jubilee-hills",
+      "type": "delivery",
+      "slot": "As soon as possible",
+      "instructions": "rtrt",
+      "paymentMethod": "razorpay",
+      "paymentStatus": "refunded",
+      "paymentRef": "pay_U7CEYJ4QfncftI",
+      "status": "cancelled",
+      "partner": null,
+      "note": "",
+      "timeline": [
+        {
+          "status": "placed",
+          "at": "2026-12-02T13:33:35.436Z"
+        },
+        {
+          "status": "paid",
+          "at": "2026-12-02T13:35:14.145Z"
+        },
+        {
+          "status": "cancelled",
+          "at": "2026-12-02T13:35:19.410Z"
+        }
+      ],
+      "createdAt": "2026-12-02T13:33:35.436Z"
+    },
+    {
+      "id": "f03f658e-f646-4e56-9da4-63bbdb7ea9a8",
+      "orderNo": "SM20261202-6758",
+      "customerId": "u-8346235a",
+      "items": [
+        {
+          "productId": "tandoori-roti",
+          "name": "Tandoori Roti",
+          "image": "/images/dishes/tandoori-roti.svg",
+          "veg": true,
+          "size": "",
+          "addons": [],
+          "note": "",
+          "unitPrice": 30,
+          "price": 30,
+          "qty": 4,
+          "lineTotal": 120
+        }
+      ],
+      "subtotal": 120,
+      "discount": 0,
+      "coupon": null,
+      "deliveryFee": 40,
+      "tax": 6,
+      "total": 166,
+      "customer": {
+        "name": "shasteyogesh",
+        "phone": "8838026509",
+        "email": "shasteyogesh@gmail.com",
+        "address": "123 dsdsds",
+        "notes": ""
+      },
+      "address": {
+        "label": "Home",
+        "line": "123 dsdsds",
+        "area": "fdgfdgfd",
+        "city": "Hyderabad",
+        "pincode": "dfgfdgf"
+      },
+      "outletId": "jubilee-hills",
+      "type": "delivery",
+      "slot": "As soon as possible",
+      "instructions": "sdfsdf",
+      "paymentMethod": "razorpay",
+      "paymentStatus": "paid",
+      "paymentRef": "demo_upi_e6978587",
+      "status": "confirmed",
+      "partner": null,
+      "note": "",
+      "timeline": [
+        {
+          "status": "placed",
+          "at": "2026-12-02T13:30:03.749Z"
+        },
+        {
+          "status": "paid",
+          "at": "2026-12-02T13:30:05.163Z"
+        }
+      ],
+      "createdAt": "2026-12-02T13:30:03.749Z"
+    },
+    {
+      "id": "7706693d-0c74-482c-a94a-6f738cfa553f",
+      "orderNo": "SM20261202-F825",
+      "customerId": "",
+      "items": [
+        {
+          "productId": "paneer-kulcha",
+          "name": "Paneer Kulcha",
+          "image": "/images/dishes/paneer-kulcha.svg",
+          "veg": true,
+          "size": "",
+          "addons": [],
+          "note": "",
+          "unitPrice": 99,
+          "price": 99,
+          "qty": 1,
+          "lineTotal": 99
+        }
+      ],
+      "subtotal": 99,
+      "discount": 0,
+      "coupon": null,
+      "deliveryFee": 40,
+      "tax": 4.95,
+      "total": 143.95,
+      "customer": {
+        "name": "shasteyogesh",
+        "phone": "883502659",
+        "email": "shasteyogesh@gmail.com",
+        "address": "1223 dfsdfsdf",
+        "notes": ""
+      },
+      "address": {
+        "label": "Home",
+        "line": "1223 dfsdfsdf",
+        "area": "dsfsdfds",
+        "city": "Hyderabad",
+        "pincode": "dsfsdf"
+      },
+      "outletId": "jubilee-hills",
+      "type": "delivery",
+      "slot": "As soon as possible",
+      "instructions": "dsfdsf",
+      "paymentMethod": "razorpay",
+      "paymentStatus": "paid",
+      "paymentRef": "demo_upi_db9eea6f",
+      "status": "confirmed",
+      "partner": null,
+      "note": "",
+      "timeline": [
+        {
+          "status": "placed",
+          "at": "2026-12-02T13:26:28.168Z"
+        },
+        {
+          "status": "paid",
+          "at": "2026-12-02T13:26:30.541Z"
+        }
+      ],
+      "createdAt": "2026-12-02T13:26:28.168Z"
+    },
+    {
+      "id": "3284c8cf-1bd8-4727-9dae-cd122203f17a",
+      "orderNo": "SM20261202-6DEE",
+      "customerId": "",
+      "items": [
+        {
+          "productId": "chicken-tikka-masala",
+          "name": "Chicken Tikka Masala",
+          "image": "/images/dishes/chicken-tikka-masala.svg",
+          "veg": false,
+          "size": "",
+          "addons": [],
+          "note": "",
+          "unitPrice": 249,
+          "price": 249,
+          "qty": 1,
+          "lineTotal": 249
+        }
+      ],
+      "subtotal": 249,
+      "discount": 0,
+      "coupon": null,
+      "deliveryFee": 40,
+      "tax": 12.45,
+      "total": 301.45,
+      "customer": {
+        "name": "dfsdfsdfsdf",
+        "phone": "8838059866",
+        "email": "Shasteyogesh@gmail.com",
+        "address": "123 433434",
+        "notes": ""
+      },
+      "address": {
+        "label": "Home",
+        "line": "123 433434",
+        "area": "3434",
+        "city": "Hyderabad",
+        "pincode": "3434"
+      },
+      "outletId": "jubilee-hills",
+      "type": "delivery",
+      "slot": "As soon as possible",
+      "instructions": "43434",
+      "paymentMethod": "razorpay",
+      "paymentStatus": "paid",
+      "paymentRef": "demo_upi_2369a141",
+      "status": "confirmed",
+      "partner": null,
+      "note": "",
+      "timeline": [
+        {
+          "status": "placed",
+          "at": "2026-12-02T13:25:39.792Z"
+        },
+        {
+          "status": "paid",
+          "at": "2026-12-02T13:25:41.190Z"
+        }
+      ],
+      "createdAt": "2026-12-02T13:25:39.792Z"
+    },
+    {
+      "id": "1378f71e-90ab-4f29-a608-32a468631088",
+      "orderNo": "SM20261202-7D28",
+      "customerId": "",
+      "items": [
+        {
+          "productId": "kadai-prawn",
+          "name": "Kadai Prawn",
+          "image": "/images/dishes/kadai-prawn.svg",
+          "veg": false,
+          "size": "",
+          "addons": [],
+          "note": "",
+          "unitPrice": 299,
+          "price": 299,
+          "qty": 1,
+          "lineTotal": 299
+        }
+      ],
+      "subtotal": 299,
+      "discount": 0,
+      "coupon": null,
+      "deliveryFee": 40,
+      "tax": 14.95,
+      "total": 353.95,
+      "customer": {
+        "name": "shasteyogesh",
+        "phone": "8838026509",
+        "email": "Shasteyogesh@gmail.com",
+        "address": "123 fsdsadasd",
+        "notes": ""
+      },
+      "address": {
+        "label": "Office",
+        "line": "123 fsdsadasd",
+        "area": "asdasd",
+        "city": "Hyderabad",
+        "pincode": "asdasdasd"
+      },
+      "outletId": "jubilee-hills",
+      "type": "delivery",
+      "slot": "Evening · 7–8 PM",
+      "instructions": "sadasd",
+      "paymentMethod": "razorpay",
+      "paymentStatus": "paid",
+      "paymentRef": "demo_upi_b5a1fd11",
+      "status": "confirmed",
+      "partner": null,
+      "note": "",
+      "timeline": [
+        {
+          "status": "placed",
+          "at": "2026-12-02T13:16:46.333Z"
+        },
+        {
+          "status": "paid",
+          "at": "2026-12-02T13:16:48.893Z"
+        }
+      ],
+      "createdAt": "2026-12-02T13:16:46.333Z"
+    },
+    {
+      "id": "230fa477-b9f9-4bea-a266-2d66b2d1610c",
+      "orderNo": "SM20261202-4BB1",
+      "customerId": "u-8346235a",
+      "items": [
+        {
+          "productId": "gobi-fried-rice-or-noodles",
+          "name": "Gobi Fried Rice or Noodles",
+          "image": "/images/dishes/gobi-fried-rice-or-noodles.svg",
+          "veg": true,
+          "size": "",
+          "addons": [],
+          "note": "",
+          "unitPrice": 149,
+          "price": 149,
+          "qty": 1,
+          "lineTotal": 149
+        }
+      ],
+      "subtotal": 149,
+      "discount": 0,
+      "coupon": null,
+      "deliveryFee": 40,
+      "tax": 7.45,
+      "total": 196.45,
+      "customer": {
+        "name": "shasteyogesh",
+        "phone": "8838026509",
+        "email": "shasteyogesh@gmail.com",
+        "address": "123 chinnakanmai",
+        "notes": ""
+      },
+      "address": {
+        "label": "Home",
+        "line": "123 chinnakanmai",
+        "area": "sadasdsa",
+        "city": "Hyderabad",
+        "pincode": "7857857"
+      },
+      "outletId": "jubilee-hills",
+      "type": "delivery",
+      "slot": "Within 1 hour",
+      "instructions": "dffgdfg",
+      "paymentMethod": "razorpay",
+      "paymentStatus": "paid",
+      "paymentRef": "pay_U7B37UwO4ZGM6C",
+      "status": "delivered",
+      "partner": {
+        "id": "ravi-kumar",
+        "name": "Ravi Kumar",
+        "phone": "+91 90000 11111",
+        "vehicle": "Bike · TS09 AB 1234"
+      },
+      "note": "",
+      "timeline": [
+        {
+          "status": "placed",
+          "at": "2026-12-02T12:23:35.274Z"
+        },
+        {
+          "status": "paid",
+          "at": "2026-12-02T12:25:21.889Z"
+        },
+        {
+          "status": "assigned",
+          "at": "2026-12-02T12:41:51.021Z"
+        },
+        {
+          "status": "out-for-delivery",
+          "at": "2026-12-02T12:41:53.315Z"
+        },
+        {
+          "status": "delivered",
+          "at": "2026-12-02T12:41:55.787Z"
+        }
+      ],
+      "createdAt": "2026-12-02T12:23:35.274Z"
+    },
+    {
+      "id": "fab05bcf-48e6-433b-ab7f-a3ff088267d6",
+      "orderNo": "SM20261202-F7F6",
+      "customerId": "u-8346235a",
+      "items": [
+        {
+          "productId": "bbq-half",
+          "name": "BBQ Half",
+          "image": "/images/dishes/bbq-half.svg",
+          "veg": false,
+          "size": "",
+          "addons": [],
+          "note": "",
+          "unitPrice": 280,
+          "price": 280,
+          "qty": 1,
+          "lineTotal": 280
+        }
+      ],
+      "subtotal": 280,
+      "discount": 0,
+      "coupon": null,
+      "deliveryFee": 40,
+      "tax": 14,
+      "total": 334,
+      "customer": {
+        "name": "shasteyogesh",
+        "phone": "8838026509",
+        "email": "shasteyogesh@gmail.com",
+        "address": "121 chinna kanmai",
+        "notes": ""
+      },
+      "address": {
+        "label": "Home",
+        "line": "121 chinna kanmai",
+        "area": "12121",
+        "city": "Hyderabad",
+        "pincode": "121212"
+      },
+      "outletId": "jubilee-hills",
+      "type": "delivery",
+      "slot": "Within 1 hour",
+      "instructions": "1222",
+      "paymentMethod": "razorpay",
+      "paymentStatus": "paid",
+      "paymentRef": "demo_upi_ecb796f1",
+      "status": "delivered",
+      "partner": {
+        "id": "ravi-kumar",
+        "name": "Ravi Kumar",
+        "phone": "+91 90000 11111",
+        "vehicle": "Bike · TS09 AB 1234"
+      },
+      "note": "",
+      "timeline": [
+        {
+          "status": "placed",
+          "at": "2026-12-02T11:54:05.096Z"
+        },
+        {
+          "status": "paid",
+          "at": "2026-12-02T11:54:06.831Z"
+        },
+        {
+          "status": "delivered",
+          "at": "2026-12-02T11:56:31.064Z"
+        }
+      ],
+      "createdAt": "2026-12-02T11:54:05.096Z"
+    },
+    {
+      "id": "6e6a0efc-0222-4c74-b0aa-ef9913723b50",
+      "orderNo": "SM20261202-3162",
+      "customerId": "",
+      "items": [
+        {
+          "productId": "paneer-kulcha",
+          "name": "Paneer Kulcha",
+          "image": "/images/dishes/paneer-kulcha.svg",
+          "veg": true,
+          "size": "",
+          "addons": [],
+          "note": "",
+          "unitPrice": 99,
+          "price": 99,
+          "qty": 1,
+          "lineTotal": 99
+        }
+      ],
+      "subtotal": 99,
+      "discount": 0,
+      "coupon": null,
+      "deliveryFee": 0,
+      "tax": 4.95,
+      "total": 103.95,
+      "customer": {
+        "name": "shaste yogesh",
+        "phone": "8838026509",
+        "email": "Shasteyogesh@gmail.com",
+        "address": "",
+        "notes": ""
+      },
+      "address": null,
+      "outletId": "jubilee-hills",
+      "type": "pickup",
+      "slot": "Within 1 hour",
+      "instructions": "1221212",
+      "paymentMethod": "razorpay",
+      "paymentStatus": "paid",
+      "paymentRef": "demo_upi_e8d733d0",
+      "status": "confirmed",
+      "partner": null,
+      "note": "",
+      "timeline": [
+        {
+          "status": "placed",
+          "at": "2026-12-02T11:51:27.702Z"
+        },
+        {
+          "status": "paid",
+          "at": "2026-12-02T11:51:30.874Z"
+        }
+      ],
+      "createdAt": "2026-12-02T11:51:27.702Z"
+    }
+  ]
+}

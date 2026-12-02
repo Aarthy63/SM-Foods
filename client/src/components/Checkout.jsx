@@ -3,7 +3,18 @@ import { api, loadRazorpayScript, money } from '../api.js'
 
 const SLOTS = ['As soon as possible', 'Within 30 minutes', 'Within 1 hour', 'Evening · 7–8 PM', 'Night · 9–10 PM']
 
-export default function Checkout({ lines, settings, payment, coupon, setCoupon, totals, user, navigate, onPlaced }) {
+export default function Checkout({ lines, settings, payment: menuPayment, coupon, setCoupon, totals, user, navigate, onPlaced }) {
+  const [payment, setPayment] = useState(menuPayment)
+  useEffect(() => {
+    setPayment(menuPayment)
+  }, [menuPayment])
+  useEffect(() => {
+    api
+      .menu()
+      .then((data) => setPayment(data.payment))
+      .catch(() => {})
+  }, [])
+
   const [form, setForm] = useState({
     name: user?.name || '',
     phone: user?.phone || '',
@@ -314,6 +325,14 @@ export default function Checkout({ lines, settings, payment, coupon, setCoupon, 
                   <span className="pay-logo">COD</span>
                 </label>
               </div>
+              {payment.mode === 'razorpay' && (
+                <p className="field-note">
+                  Secured by <strong>Razorpay</strong>
+                  {payment.keyId?.startsWith('rzp_test_')
+                    ? ' · test mode — use Razorpay test UPI/cards, no real money.'
+                    : ' · UPI, cards and net banking.'}
+                </p>
+              )}
               {payment.mode === 'demo' && (
                 <p className="field-note">
                   Razorpay keys are not configured, so online payments run in <strong>demo mode</strong> — no real money is charged.

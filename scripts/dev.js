@@ -3,7 +3,7 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
-const devPorts = [5173, 5174, 5175]
+const devPorts = [3000, 5173, 5174, 5175]
 
 function pidsListeningOnPort(port) {
   if (process.platform === 'win32') {
@@ -62,7 +62,7 @@ const colors = { api: '\x1b[33m', client: '\x1b[36m', admin: '\x1b[35m', deliver
 const reset = '\x1b[0m'
 
 const tasks = [
-  { name: 'api', args: ['--env-file-if-exists=.env', 'server/index.js'] },
+  { name: 'api', args: ['server/index.js'] },
   { name: 'client', args: [viteBin, '--config', 'client/vite.config.js'] },
   { name: 'admin', args: [viteBin, '--config', 'admin/vite.config.js'] },
   { name: 'delivery', args: [viteBin, '--config', 'delivery/vite.config.js'] },
@@ -90,6 +90,11 @@ for (const task of tasks) {
   child.on('exit', (code) => {
     if (shuttingDown) return
     console.error(`${label} exited with code ${code}`)
+    if (task.name === 'api' && code === 0) {
+      console.error(
+        `${colors.api}api${reset}   If this happened right after startup, port 3000 may still be in use (close other node processes and run npm run dev again).`
+      )
+    }
     shutdown(code ?? 1)
   })
 }
