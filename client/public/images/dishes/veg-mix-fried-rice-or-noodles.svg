@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Veg Mix Fried Rice or Noodles">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF7EA" />
+      <stop offset="1" stop-color="#F7E1C2" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.85" />
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)" />
+  <circle cx="560" cy="250" r="380" fill="url(#glow)" />
+  <g transform="rotate(6 560 250)">
+    <circle cx="560" cy="250" r="190" fill="#ffffff" opacity="0.72" />
+    <circle cx="560" cy="250" r="176" fill="none" stroke="#E7C89B" stroke-width="2" />
+    <circle cx="560" cy="250" r="118" fill="none" stroke="#E7C89B" stroke-width="1.5" opacity="0.8" />
+    <circle cx="642" cy="267" r="6" fill="#B4531A" opacity="0.16" /><circle cx="612" cy="354" r="7" fill="#B4531A" opacity="0.16" /><circle cx="498" cy="384" r="8" fill="#B4531A" opacity="0.16" /><circle cx="458" cy="275" r="4" fill="#B4531A" opacity="0.16" /><circle cx="452" cy="166" r="5" fill="#B4531A" opacity="0.16" /><circle cx="559" cy="157" r="6" fill="#B4531A" opacity="0.16" /><circle cx="657" cy="170" r="7" fill="#B4531A" opacity="0.16" />
+  </g>
+  <rect x="64" y="66" width="26" height="26" rx="6" fill="none" stroke="#1B7A3E" stroke-width="3" />
+  <circle cx="77" cy="79" r="7" fill="#1B7A3E" />
+  <text x="104" y="87" font-family="Helvetica, Arial, sans-serif" font-size="20" letter-spacing="4" fill="#B4531A" font-weight="700">FRIED RICE &amp; NOODLES</text>
+  <text font-family="Georgia, 'Times New Roman', serif" font-size="74" font-weight="700" fill="#3F2A16"><tspan x="64" y="259">Veg Mix Fried</tspan><tspan x="64" y="342">Rice or Noodles</tspan></text>
+  <rect x="64" y="452" width="72" height="4" rx="2" fill="#B4531A" opacity="0.7" />
+  <text x="64" y="512" font-family="Helvetica, Arial, sans-serif" font-size="22" letter-spacing="3" fill="#3F2A16" opacity="0.72">SM FOODS</text>
+</svg>

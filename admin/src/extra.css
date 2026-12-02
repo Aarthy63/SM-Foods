@@ -1,0 +1,110 @@
+/* Dashboard charts, top sellers and small helpers */
+
+.bar-chart {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  height: 180px;
+  padding: 10px 4px 0;
+}
+
+.bar-chart.tall { height: 240px; }
+
+.bar-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 6px;
+  height: 100%;
+  min-width: 0;
+}
+
+.bar {
+  width: 100%;
+  max-width: 46px;
+  border-radius: 7px 7px 3px 3px;
+  background: linear-gradient(180deg, rgba(243, 226, 182, 0.95), rgba(216, 178, 92, 0.45));
+  min-height: 3px;
+  transition: filter 0.2s ease;
+}
+
+.bar-col:hover .bar { filter: brightness(1.15); }
+
+.bar-value {
+  font-size: 0.62rem;
+  color: var(--muted);
+  white-space: nowrap;
+  min-height: 12px;
+}
+
+.bar-label {
+  font-size: 0.66rem;
+  color: var(--muted);
+  letter-spacing: 0.04em;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+}
+
+.top-list { display: grid; gap: 10px; margin-top: 6px; }
+
+.top-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.top-row:last-child { border-bottom: 0; }
+.top-row div { display: flex; flex-direction: column; }
+
+.rank {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--line-strong);
+  color: var(--gold-light);
+  font-size: 0.75rem;
+  flex-shrink: 0;
+}
+
+.mini-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+
+.mini-stats div { display: flex; flex-direction: column; }
+.mini-stats span { font-size: 0.64rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
+.mini-stats strong { font-family: var(--serif); font-size: 1.35rem; color: var(--gold-light); }
+
+.filter-row.inline { gap: 6px; }
+.filter-row .input { min-width: 220px; }
+.filter-row .push { margin-left: auto; }
+.panel-head .input { max-width: 240px; }
+
+.detail-line em { font-style: normal; }
+
+@media (max-width: 900px) {
+  .bar-value { display: none; }
+}
+
+/* Native <select> popups inherit the light theme text but not the dark
+   background, so option lists were white on white. Theme the popup. */
+select { color-scheme: dark; }
+
+select option,
+select optgroup {
+  background-color: #17130b;
+  color: #f4eddf;
+}
