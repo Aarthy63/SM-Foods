@@ -8,6 +8,7 @@
     "dev": "node scripts/dev.js",
     "build": "vite build --config client/vite.config.js && vite build --config admin/vite.config.js && vite build --config delivery/vite.config.js",
     "start": "node --env-file-if-exists=.env server/index.js --prod",
+    "start:api": "node --env-file-if-exists=.env server/index.js",
     "preview": "node --env-file-if-exists=.env server/index.js --prod",
     "api": "node --env-file-if-exists=.env server/index.js",
     "images:dishes": "node scripts/dish-images.js"
