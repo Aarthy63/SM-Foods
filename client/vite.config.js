@@ -1,9 +1,16 @@
-import { defineConfig } from 'vite'
+import { defineConfig, loadEnv } from 'vite'
 import react from '@vitejs/plugin-react'
 import { fileURLToPath, URL } from 'node:url'
 
-export default defineConfig({
+const projectRoot = fileURLToPath(new URL('..', import.meta.url))
+
+export default defineConfig(({ mode }) => {
+  const env = loadEnv(mode, projectRoot, '')
+  const viteApiUrl = env.VITE_API_URL || 'https://sm-foods-server.onrender.com'
+
+  return {
   root: fileURLToPath(new URL('.', import.meta.url)),
+  envDir: projectRoot,
   cacheDir: fileURLToPath(new URL('../node_modules/.vite-client', import.meta.url)),
   plugins: [react()],
   server: {
@@ -15,4 +22,7 @@ export default defineConfig({
     outDir: fileURLToPath(new URL('../dist/client', import.meta.url)),
     emptyOutDir: true,
   },
-})
+  define: {
+    'import.meta.env.VITE_API_URL': JSON.stringify(viteApiUrl),
+  },
+}})

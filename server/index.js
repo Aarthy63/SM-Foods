@@ -21,10 +21,14 @@ const app = express()
 app.disable('x-powered-by')
 app.use(express.json({ limit: '256kb' }))
 
-const corsOrigins = (process.env.CORS_ORIGINS || '')
+let corsOrigins = (process.env.CORS_ORIGINS || '')
   .split(',')
   .map((s) => s.trim())
   .filter(Boolean)
+
+if (!corsOrigins.length && (apiOnly || process.env.RENDER)) {
+  corsOrigins = ['https://sm-foods-frontend.onrender.com']
+}
 
 if (corsOrigins.length) {
   app.use((req, res, next) => {
