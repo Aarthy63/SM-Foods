@@ -1,3 +1,5 @@
+import { apiUrl } from '../../shared/api-url.js'
+
 const TOKEN_KEY = 'sm-foods-rider-token'
 
 export const getToken = () => localStorage.getItem(TOKEN_KEY) || ''
@@ -25,16 +27,18 @@ async function request(url, options = {}) {
   return data
 }
 
+const p = (path) => apiUrl(path)
+
 export const api = {
   login: (email, password) =>
-    request('/api/partner/login', { method: 'POST', body: JSON.stringify({ email, password }) }),
-  me: () => request('/api/partner/me'),
-  deliveries: () => request('/api/partner/deliveries'),
+    request(p('/api/partner/login'), { method: 'POST', body: JSON.stringify({ email, password }) }),
+  me: () => request(p('/api/partner/me')),
+  deliveries: () => request(p('/api/partner/deliveries')),
   setStatus: (status) =>
-    request('/api/partner/status', { method: 'PATCH', body: JSON.stringify({ status }) }),
-  accept: (id) => request(`/api/partner/orders/${id}/accept`, { method: 'POST', body: '{}' }),
+    request(p('/api/partner/status'), { method: 'PATCH', body: JSON.stringify({ status }) }),
+  accept: (id) => request(p(`/api/partner/orders/${id}/accept`), { method: 'POST', body: '{}' }),
   act: (id, action) =>
-    request(`/api/partner/orders/${id}`, { method: 'PATCH', body: JSON.stringify({ action }) }),
+    request(p(`/api/partner/orders/${id}`), { method: 'PATCH', body: JSON.stringify({ action }) }),
 }
 
 export const money = (value) => `₹${Number(value || 0).toLocaleString('en-IN')}`
