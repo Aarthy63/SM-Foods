@@ -51,7 +51,7 @@ export default function App() {
     <div className="admin-shell">
       <aside className="rail">
         <div className="rail-brand">
-          <img src="/logo.webp" alt="" width="48" height="48" />
+          <img src={`${import.meta.env.BASE_URL}logo.webp`} alt="" width="48" height="48" />
           <div>
             <strong>SM Foods</strong>
             <span>Owner panel</span>

@@ -23,7 +23,7 @@ export default function Login({ onLogin }) {
   return (
     <div className="login-page">
       <form className="login-card" onSubmit={submit}>
-        <img src="/logo.webp" alt="SM Foods" width="86" height="86" />
+        <img src={`${import.meta.env.BASE_URL}logo.webp`} alt="SM Foods" width="86" height="86" />
         <span className="eyebrow">Restaurant admin</span>
         <h1>Welcome back</h1>
         <p>Sign in to manage orders, the menu and payments.</p>
