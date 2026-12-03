@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react'
 import { OutletCard } from './Home.jsx'
+import ScrollReveal from './ScrollReveal.jsx'
 
 export default function Restaurants({ restaurants, navigate }) {
   const [query, setQuery] = useState('')
@@ -27,7 +28,7 @@ export default function Restaurants({ restaurants, navigate }) {
   return (
     <div className="restaurants-page">
       <div className="container">
-        <div className="page-head">
+        <ScrollReveal as="div" className="page-head" variant="fade-up" scrub>
           <div>
             <span className="eyebrow">Smart search</span>
             <h1 className="serif">Restaurants near you</h1>
@@ -40,9 +41,9 @@ export default function Restaurants({ restaurants, navigate }) {
             </svg>
             <input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Search by area or cuisine…" aria-label="Search restaurants" />
           </label>
-        </div>
+        </ScrollReveal>
 
-        <div className="filter-bar">
+        <ScrollReveal as="div" className="filter-bar" variant="fade-in" delay={80}>
           <label className="inline-select">
             Min rating
             <select value={minRating} onChange={(event) => setMinRating(Number(event.target.value))}>
@@ -72,11 +73,13 @@ export default function Restaurants({ restaurants, navigate }) {
             <input type="checkbox" checked={openOnly} onChange={(event) => setOpenOnly(event.target.checked)} />
             Open now
           </label>
-        </div>
+        </ScrollReveal>
 
         <div className="restaurant-grid">
-          {filtered.slice(0, visible).map((outlet) => (
-            <OutletCard key={outlet.id} outlet={outlet} navigate={navigate} />
+          {filtered.slice(0, visible).map((outlet, index) => (
+            <ScrollReveal key={outlet.id} variant="zoom" delay={(index % 6) * 75}>
+              <OutletCard outlet={outlet} navigate={navigate} />
+            </ScrollReveal>
           ))}
         </div>
 

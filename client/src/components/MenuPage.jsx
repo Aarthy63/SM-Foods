@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react'
 import DishCard from './DishCard.jsx'
+import ScrollReveal from './ScrollReveal.jsx'
 import { discountPrice } from '../api.js'
 
 const SORTS = [
@@ -39,7 +40,7 @@ export default function MenuPage({ menu, navigate, query, setQuery, activeCatego
   return (
     <div className="menu-page">
       <div className="container">
-        <div className="page-head">
+        <ScrollReveal as="div" className="page-head" variant="fade-up" scrub>
           <div>
             <span className="eyebrow">The kitchen</span>
             <h1 className="serif">Food menu</h1>
@@ -58,10 +59,10 @@ export default function MenuPage({ menu, navigate, query, setQuery, activeCatego
               aria-label="Search dishes"
             />
           </label>
-        </div>
+        </ScrollReveal>
 
         <div className="menu-layout">
-          <aside className="filter-panel">
+          <ScrollReveal as="aside" className="filter-panel" variant="fade-right">
             <h3>Categories</h3>
             <button
               type="button"
@@ -115,7 +116,7 @@ export default function MenuPage({ menu, navigate, query, setQuery, activeCatego
                 {value === 0 ? 'Any rating' : `${value}★ & above`}
               </label>
             ))}
-          </aside>
+          </ScrollReveal>
 
           <div>
             <div className="menu-toolbar">
@@ -132,15 +133,16 @@ export default function MenuPage({ menu, navigate, query, setQuery, activeCatego
 
             {filtered.length ? (
               <div className="dish-grid">
-                {filtered.map((product) => (
-                  <DishCard
-                    key={product.id}
-                    product={product}
-                    navigate={navigate}
-                    wished={wishlist.includes(product.id)}
-                    onWish={onWish}
-                    onAdd={onAdd}
-                  />
+                {filtered.map((product, index) => (
+                  <ScrollReveal key={product.id} variant="fade-up" scrub>
+                    <DishCard
+                      product={product}
+                      navigate={navigate}
+                      wished={wishlist.includes(product.id)}
+                      onWish={onWish}
+                      onAdd={onAdd}
+                    />
+                  </ScrollReveal>
                 ))}
               </div>
             ) : (

@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useState } from 'react'
+import PageLoader from './PageLoader.jsx'
 import { api, money } from '../api.js'
 
 const FLOW = ['placed', 'confirmed', 'preparing', 'ready', 'out-for-delivery', 'delivered']
@@ -61,12 +62,7 @@ export default function OrderView({ orderId, navigate, settings }) {
   }
 
   if (!order) {
-    return (
-      <div className="page-status" role="status">
-        <span className="spinner" aria-hidden="true" />
-        <p>Fetching your order…</p>
-      </div>
-    )
+    return <PageLoader message="Fetching your order" />
   }
 
   const stepIndex = FLOW.indexOf(order.status)

@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useState } from 'react'
 import DishCard from './DishCard.jsx'
+import PageLoader from './PageLoader.jsx'
 import { api, money } from '../api.js'
 
 const TABS = [
@@ -51,12 +52,7 @@ export default function Account({ tab, setTab, user, navigate, menu, onAdd, onWi
   }
 
   if (!data) {
-    return (
-      <div className="page-status" role="status">
-        <span className="spinner" aria-hidden="true" />
-        <p>Loading your account…</p>
-      </div>
-    )
+    return <PageLoader message="Loading your account" />
   }
 
   return (

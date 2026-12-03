@@ -15,6 +15,9 @@ import TrackOrder from './components/TrackOrder.jsx'
 import Legal from './components/Legal.jsx'
 import CartDrawer from './components/CartDrawer.jsx'
 import Footer from './components/Footer.jsx'
+import ScrollProgress from './components/ScrollProgress.jsx'
+import PageLoader from './components/PageLoader.jsx'
+import usePointerGlow from './effects/usePointerGlow.js'
 import { api, discountPrice, getToken, setToken } from './api.js'
 
 const CART_KEY = 'sm-foods-cart-v2'
@@ -76,6 +79,7 @@ export default function App() {
   const [wishlist, setWishlist] = useState(() => readJson(WISH_KEY, []))
   const [toast, setToast] = useState('')
   const toastTimer = useRef(null)
+  usePointerGlow(Boolean(menu) && !loading)
 
   useEffect(() => {
     const controller = new AbortController()
@@ -356,6 +360,7 @@ export default function App() {
 
   return (
     <>
+      {!hideChrome && !loading && <ScrollProgress />}
       {!hideChrome && (
         <Header
           cartCount={cartCount}
@@ -373,10 +378,7 @@ export default function App() {
       )}
 
       {loading && (
-        <div className="page-status" role="status">
-          <span className="spinner" aria-hidden="true" />
-          <p>Setting the table…</p>
-        </div>
+        <PageLoader variant="app" message="Setting the table" />
       )}
 
       {error && !loading && (
@@ -388,10 +390,10 @@ export default function App() {
       )}
 
       {menu && !loading && (
-        <>
+        <div className="app-content app-content--ready">
           {page}
           {!hideChrome && <Footer settings={menu.settings} payment={menu.payment} navigate={navigate} />}
-        </>
+        </div>
       )}
 
       <CartDrawer

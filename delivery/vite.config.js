@@ -27,8 +27,8 @@ export default defineConfig(({ command, mode }) => {
       outDir: fileURLToPath(new URL('../dist/delivery', import.meta.url)),
       emptyOutDir: true,
     },
-    define: {
-      'import.meta.env.VITE_API_URL': JSON.stringify(viteApiUrl),
-    },
+    ...(command === 'build'
+      ? { define: { 'import.meta.env.VITE_API_URL': JSON.stringify(viteApiUrl) } }
+      : {}),
   }
 })

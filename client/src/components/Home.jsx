@@ -1,6 +1,10 @@
 import { useState } from 'react'
 import DishCard from './DishCard.jsx'
+import ScrollReveal from './ScrollReveal.jsx'
+import HeroVisual from './HeroVisual.jsx'
 import { discountPrice, money } from '../api.js'
+
+const HERO_STAGGER = [0, 90, 180, 300, 460]
 
 const TABS = [
   { id: 'recommended', label: 'Recommended' },
@@ -32,18 +36,24 @@ export default function Home({ menu, navigate, cart, onAdd, wishlist, onWish, lo
     <div className="home">
       <section className="hero">
         <div className="container hero-grid">
-          <div className="hero-copy">
-            <span className="eyebrow">Now delivering across Hyderabad</span>
-            <h1>
+          <div className="hero-copy hero-enter-left">
+            <span className="eyebrow hero-enter-item" style={{ '--hero-i': `${HERO_STAGGER[0]}ms` }}>
+              Now delivering across Hyderabad
+            </span>
+            <h1 className="hero-enter-item" style={{ '--hero-i': `${HERO_STAGGER[1]}ms` }}>
               Slow-cooked <em>gold</em>,<br />
               delivered hot.
             </h1>
-            <p className="lede">
+            <p className="lede hero-enter-item" style={{ '--hero-i': `${HERO_STAGGER[2]}ms` }}>
               Wok-tossed rice and noodles, tandoori breads brushed with butter, and gravies that simmer
               for hours — cooked to order and at your door in 30 minutes.
             </p>
 
-            <form className="hero-search" onSubmit={submitSearch}>
+            <form
+              className="hero-search hero-enter-item"
+              style={{ '--hero-i': `${HERO_STAGGER[3]}ms` }}
+              onSubmit={submitSearch}
+            >
               <label className="hero-field grow">
                 <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true">
                   <circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" strokeWidth="1.7" />
@@ -68,73 +78,67 @@ export default function Home({ menu, navigate, cart, onAdd, wishlist, onWish, lo
                   {!outlets.length && <option value="Hyderabad">Hyderabad</option>}
                 </select>
               </label>
-              <button className="btn" type="submit">Order now</button>
+              <button className="btn hero-cta" type="submit">Order now</button>
             </form>
 
-            <div className="hero-stats">
+            <div className="hero-stats hero-enter-item" style={{ '--hero-i': `${HERO_STAGGER[4]}ms` }}>
               <div><strong>38</strong><span>dishes on the menu</span></div>
               <div><strong>30 min</strong><span>average delivery</span></div>
               <div><strong>4.7★</strong><span>from 2,700+ ratings</span></div>
             </div>
           </div>
 
-          <div className="hero-visual">
-            <div className="hero-frame">
-              <img src="/images/hero.jpg" alt="An SM Foods spread of curries, tandoori chicken, naan and fried rice" />
-            </div>
-            <div className="hero-badge">
-              <img src="/logo.webp" alt="" width="42" height="42" aria-hidden="true" />
-              <div>
-                <strong>{settings.restaurantOpen ? 'Open now' : 'Currently closed'}</strong>
-                <span>{settings.hours}</span>
-              </div>
-            </div>
-            <div className="hero-offer-banner">
-              <span>Today’s offer</span>
-              <strong>50% off up to ₹150</strong>
-              <em>Use WELCOME50</em>
-            </div>
-          </div>
+          <HeroVisual settings={settings} />
         </div>
       </section>
 
-      <section className="section category-strip">
+      <ScrollReveal as="section" className="section category-strip" variant="fade-up" scrub>
         <div className="container">
-          <div className="section-head slim">
+          <ScrollReveal as="div" className="section-head slim" variant="fade-up" scrub>
             <div>
               <span className="eyebrow">Browse by craving</span>
               <h2 className="serif">Food categories</h2>
             </div>
             <button className="text-button" type="button" onClick={() => navigate('/menu')}>View full menu →</button>
-          </div>
+          </ScrollReveal>
           <div className="category-grid">
             {categories.map((category) => {
               const count = products.filter((product) => product.categoryId === category.id).length
               return (
-                <a
+                <ScrollReveal
                   key={category.id}
+                  as="a"
                   className="category-tile"
+                  variant="zoom"
+                  scrub
                   href={`/menu?cat=${category.id}`}
                   onClick={(event) => { event.preventDefault(); navigate(`/menu?cat=${category.id}`) }}
                 >
                   <span className="category-icon" aria-hidden="true">{category.icon || '🍽️'}</span>
                   <strong>{category.name}</strong>
                   <span className="muted small">{count} dishes</span>
-                </a>
+                </ScrollReveal>
               )
             })}
-            <a className="category-tile highlight" href="/offers" onClick={(event) => { event.preventDefault(); navigate('/offers') }}>
+            <ScrollReveal
+              as="a"
+              className="category-tile highlight"
+              variant="zoom"
+              scrub
+              href="/offers"
+              onClick={(event) => { event.preventDefault(); navigate('/offers') }}
+            >
               <span className="category-icon" aria-hidden="true">🎁</span>
               <strong>Offers &amp; combos</strong>
               <span className="muted small">{coupons.length} live coupons</span>
-            </a>
+            </ScrollReveal>
           </div>
         </div>
-      </section>
+      </ScrollReveal>
 
-      <section className="section">
+      <ScrollReveal as="section" className="section home-popular" variant="fade-up" scrub>
         <div className="container">
-          <div className="section-head">
+          <ScrollReveal as="div" className="section-head" variant="fade-up" scrub>
             <div>
               <span className="eyebrow">Loved by the city</span>
               <h2 className="serif">Popular food items</h2>
@@ -153,94 +157,103 @@ export default function Home({ menu, navigate, cart, onAdd, wishlist, onWish, lo
                 </button>
               ))}
             </div>
-          </div>
+          </ScrollReveal>
           <div className="dish-grid">
             {popular.map((product) => (
-              <DishCard
-                key={product.id}
-                product={product}
-                navigate={navigate}
-                wished={wishlist.includes(product.id)}
-                onWish={onWish}
-                onAdd={onAdd}
-              />
+              <ScrollReveal key={product.id} variant="fade-up" scrub>
+                <DishCard
+                  product={product}
+                  navigate={navigate}
+                  wished={wishlist.includes(product.id)}
+                  onWish={onWish}
+                  onAdd={onAdd}
+                />
+              </ScrollReveal>
             ))}
           </div>
         </div>
-      </section>
+      </ScrollReveal>
 
-      <section className="section restaurants-strip">
+      <ScrollReveal as="section" className="section restaurants-strip" variant="fade-up" scrub>
         <div className="container">
-          <div className="section-head slim">
+          <ScrollReveal as="div" className="section-head slim" variant="fade-up" scrub>
             <div>
               <span className="eyebrow">Our kitchens</span>
               <h2 className="serif">Popular restaurants</h2>
             </div>
             <button className="text-button" type="button" onClick={() => navigate('/restaurants')}>All outlets →</button>
-          </div>
+          </ScrollReveal>
           <div className="restaurant-grid">
             {outlets.slice(0, 3).map((outlet) => (
-              <OutletCard key={outlet.id} outlet={outlet} navigate={navigate} />
+              <ScrollReveal key={outlet.id} variant="zoom" scrub>
+                <OutletCard outlet={outlet} navigate={navigate} />
+              </ScrollReveal>
             ))}
           </div>
         </div>
-      </section>
+      </ScrollReveal>
 
-      <section className="section offers-strip">
+      <ScrollReveal as="section" className="section offers-strip" variant="fade-up" scrub>
         <div className="container">
-          <div className="section-head slim">
+          <ScrollReveal as="div" className="section-head slim" variant="fade-up" scrub>
             <div>
               <span className="eyebrow">Save on every order</span>
               <h2 className="serif">Offers &amp; discounts</h2>
             </div>
-          </div>
+          </ScrollReveal>
           <div className="coupon-grid">
-            {coupons.slice(0, 4).map((coupon) => <CouponCard key={coupon.code} coupon={coupon} />)}
+            {coupons.slice(0, 4).map((coupon) => (
+              <ScrollReveal key={coupon.code} variant="fade-up" scrub>
+                <CouponCard coupon={coupon} />
+              </ScrollReveal>
+            ))}
           </div>
         </div>
-      </section>
+      </ScrollReveal>
 
-      <section className="section">
+      <ScrollReveal as="section" className="section home-testimonials" variant="soft" scrub>
         <div className="container testimonial-grid">
-          <div className="testimonial-copy">
+          <ScrollReveal as="div" className="testimonial-copy" variant="fade-right" scrub>
             <span className="eyebrow">Customer stories</span>
             <h2 className="serif">What the neighbourhood says</h2>
             <p className="muted">
               Over 2,700 ratings across our three kitchens. Here is what lands in the reviews most often.
             </p>
-            <div className="rating-summary">
+            <ScrollReveal as="div" className="rating-summary" variant="zoom" scrub>
               <strong>4.7</strong>
               <div>
                 <span className="stars" aria-hidden="true">★★★★★</span>
                 <span className="muted small">Average of 2,703 ratings</span>
               </div>
-            </div>
-          </div>
+            </ScrollReveal>
+          </ScrollReveal>
           <div className="testimonial-list">
             {testimonials.slice(0, 3).map((item) => (
-              <blockquote key={item.id} className="testimonial">
+              <ScrollReveal key={item.id} as="blockquote" className="testimonial" variant="fade-left" scrub>
                 <span className="stars" aria-hidden="true">{'★'.repeat(item.rating)}{'☆'.repeat(5 - item.rating)}</span>
                 <p>“{item.text}”</p>
                 <footer>
                   <strong>{item.name}</strong>
                   <span className="muted small">{item.area}</span>
                 </footer>
-              </blockquote>
+              </ScrollReveal>
             ))}
           </div>
         </div>
-      </section>
+      </ScrollReveal>
 
-      <section className="section newsletter-band">
-        <div className="container newsletter-inner">
+      <ScrollReveal as="section" className="section newsletter-band" variant="soft" scrub>
+        <ScrollReveal as="div" className="container newsletter-inner" variant="fade-up" scrub>
           <div>
             <span className="eyebrow">Get it first</span>
             <h2 className="serif">Offers, new dishes and weekend specials</h2>
             <p className="muted small">One email a week. No spam, and you can unsubscribe any time.</p>
           </div>
-          <Newsletter />
-        </div>
-      </section>
+          <ScrollReveal variant="fade-left" scrub>
+            <Newsletter />
+          </ScrollReveal>
+        </ScrollReveal>
+      </ScrollReveal>
     </div>
   )
 }

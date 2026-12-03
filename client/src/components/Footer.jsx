@@ -1,3 +1,5 @@
+import ScrollReveal from './ScrollReveal.jsx'
+
 export default function Footer({ settings, payment, navigate }) {
   const go = (to) => (event) => {
     event.preventDefault()
@@ -6,7 +8,7 @@ export default function Footer({ settings, payment, navigate }) {
 
   return (
     <footer className="site-footer" id="visit">
-      <div className="container footer-grid">
+      <ScrollReveal as="div" className="container footer-grid" variant="fade-up">
         <div className="footer-brand">
           <img src="/logo.webp" alt="SM Foods" width="74" height="74" />
           <p>
@@ -59,12 +61,12 @@ export default function Footer({ settings, payment, navigate }) {
           <a href="/terms" onClick={go('/terms')}>Terms &amp; conditions</a>
           <a href="/refund" onClick={go('/refund')}>Refund policy</a>
         </div>
-      </div>
+      </ScrollReveal>
 
-      <div className="container footer-bottom">
+      <ScrollReveal as="div" className="container footer-bottom" variant="fade-in" delay={120}>
         <span>© {new Date().getFullYear()} SM Foods. All rights reserved.</span>
         <span>{settings.announcement}</span>
-      </div>
+      </ScrollReveal>
     </footer>
   )
 }

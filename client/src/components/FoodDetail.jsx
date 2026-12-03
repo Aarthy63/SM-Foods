@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import DishCard from './DishCard.jsx'
+import PageLoader from './PageLoader.jsx'
 import { api, discountPrice, money } from '../api.js'
 
 export default function FoodDetail({ id, navigate, onAdd, wishlist, onWish }) {
@@ -47,12 +48,7 @@ export default function FoodDetail({ id, navigate, onAdd, wishlist, onWish }) {
   }
 
   if (!data) {
-    return (
-      <div className="page-status" role="status">
-        <span className="spinner" aria-hidden="true" />
-        <p>Plating up…</p>
-      </div>
-    )
+    return <PageLoader message="Plating up" />
   }
 
   const { product, reviews, related, category, addons: allAddons } = data

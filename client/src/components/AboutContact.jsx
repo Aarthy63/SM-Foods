@@ -1,18 +1,19 @@
 import { useState } from 'react'
+import ScrollReveal from './ScrollReveal.jsx'
 
 export function About({ settings, navigate }) {
   return (
     <div className="about-page">
       <div className="container">
-        <div className="page-head">
+        <ScrollReveal as="div" className="page-head" variant="fade-up" scrub>
           <div>
             <span className="eyebrow">Our story</span>
             <h1 className="serif">About SM Foods</h1>
           </div>
-        </div>
+        </ScrollReveal>
 
         <div className="about-grid">
-          <div className="about-copy">
+          <ScrollReveal as="div" className="about-copy" variant="fade-right">
             <p className="lede">{settings.about}</p>
             <p>
               Every gravy is built from scratch each morning: tomatoes reduced for hours, cashews soaked
@@ -30,11 +31,11 @@ export function About({ settings, navigate }) {
               <div><strong>4.7★</strong><span>average rating</span></div>
             </div>
             <button className="btn" type="button" onClick={() => navigate('/menu')}>Explore the menu</button>
-          </div>
-          <div className="about-visual">
+          </ScrollReveal>
+          <ScrollReveal as="div" className="about-visual" variant="fade-left" delay={120}>
             <img src="/images/hero.jpg" alt="The SM Foods kitchen spread" />
             <img src="/images/tandoori.jpg" alt="Tandoori chicken on the grill" className="secondary" />
-          </div>
+          </ScrollReveal>
         </div>
 
         <section className="values-grid">
@@ -42,11 +43,11 @@ export function About({ settings, navigate }) {
             { title: 'Cooked to order', text: 'Nothing sits under a heat lamp. Your dish starts when your order is confirmed.' },
             { title: 'Honest pricing', text: 'Menu prices include the food. Taxes and delivery are shown before you pay.' },
             { title: 'Safe packaging', text: 'Leak-proof containers, sealed bags and contactless handover on request.' },
-          ].map((value) => (
-            <article key={value.title} className="value-card">
+          ].map((value, index) => (
+            <ScrollReveal key={value.title} as="article" className="value-card" variant="fade-up" delay={index * 90}>
               <h3 className="serif">{value.title}</h3>
               <p className="muted">{value.text}</p>
-            </article>
+            </ScrollReveal>
           ))}
         </section>
       </div>
@@ -61,17 +62,19 @@ export function Contact({ settings, outlets }) {
   return (
     <div className="contact-page">
       <div className="container">
-        <div className="page-head">
+        <ScrollReveal as="div" className="page-head" variant="fade-up" scrub>
           <div>
             <span className="eyebrow">We are listening</span>
             <h1 className="serif">Contact us</h1>
             <p className="muted">Order issues, bulk catering or feedback — the kitchen answers within a few hours.</p>
           </div>
-        </div>
+        </ScrollReveal>
 
         <div className="contact-grid">
-          <form
+          <ScrollReveal
+            as="form"
             className="panel contact-form"
+            variant="fade-right"
             onSubmit={(event) => {
               event.preventDefault()
               setSent(true)
@@ -93,9 +96,9 @@ export function Contact({ settings, outlets }) {
             </label>
             {sent && <p className="form-note">Thanks — your message is noted. This demo does not send email.</p>}
             <button className="btn" type="submit">Send message</button>
-          </form>
+          </ScrollReveal>
 
-          <div className="contact-side">
+          <ScrollReveal as="div" className="contact-side" variant="fade-left" delay={100}>
             <div className="panel">
               <h3 className="serif">Head office</h3>
               <p>{settings.address}</p>
@@ -112,7 +115,7 @@ export function Contact({ settings, outlets }) {
                 </div>
               ))}
             </div>
-          </div>
+          </ScrollReveal>
         </div>
       </div>
     </div>

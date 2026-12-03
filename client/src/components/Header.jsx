@@ -39,6 +39,15 @@ export default function Header({
 
   useEffect(() => setOpen(false), [path])
 
+  const [scrolled, setScrolled] = useState(false)
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 24)
+    onScroll()
+    window.addEventListener('scroll', onScroll, { passive: true })
+    return () => window.removeEventListener('scroll', onScroll)
+  }, [])
+
   const submitSearch = (event) => {
     event.preventDefault()
     onSearch(text.trim())
@@ -51,7 +60,7 @@ export default function Header({
   }
 
   return (
-    <header className="site-header">
+    <header className={scrolled ? 'site-header is-scrolled' : 'site-header'}>
       <div className="container header-top">
         <a className="brand" href="/" onClick={go('/')}>
           <img src="/logo.webp" alt="SM Foods" width="44" height="44" />
