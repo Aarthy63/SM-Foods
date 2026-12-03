@@ -1,3 +1,5 @@
+import { apiUrl } from '../../shared/api-url.js'
+
 const TOKEN_KEY = 'sm-foods-customer-token'
 
 export const getToken = () => localStorage.getItem(TOKEN_KEY) || ''
@@ -26,26 +28,26 @@ const patch = (url, body) => request(url, { method: 'PATCH', body: JSON.stringif
 const del = (url) => request(url, { method: 'DELETE' })
 
 export const api = {
-  menu: () => request('/api/menu'),
-  product: (id) => request(`/api/products/${encodeURIComponent(id)}`),
-  restaurants: () => request('/api/restaurants'),
-  offers: () => request('/api/offers'),
-  validateCoupon: (code, subtotal) => post('/api/coupons/validate', { code, subtotal }),
-  createOrder: (body) => post('/api/orders', body),
-  order: (key) => request(`/api/orders/${encodeURIComponent(key)}`),
-  cancelOrder: (id, phone) => post(`/api/orders/${encodeURIComponent(id)}/cancel`, { phone }),
-  startRazorpayPayment: (orderId) => post('/api/payments/razorpay/order', { orderId }),
-  verifyRazorpayPayment: (body) => post('/api/payments/razorpay/verify', body),
-  payDemo: (orderId, method) => post('/api/payments/demo', { orderId, method }),
+  menu: () => request(apiUrl('/api/menu')),
+  product: (id) => request(apiUrl(`/api/products/${encodeURIComponent(id)}`)),
+  restaurants: () => request(apiUrl('/api/restaurants')),
+  offers: () => request(apiUrl('/api/offers')),
+  validateCoupon: (code, subtotal) => post(apiUrl('/api/coupons/validate'), { code, subtotal }),
+  createOrder: (body) => post(apiUrl('/api/orders'), body),
+  order: (key) => request(apiUrl(`/api/orders/${encodeURIComponent(key)}`)),
+  cancelOrder: (id, phone) => post(apiUrl(`/api/orders/${encodeURIComponent(id)}/cancel`), { phone }),
+  startRazorpayPayment: (orderId) => post(apiUrl('/api/payments/razorpay/order'), { orderId }),
+  verifyRazorpayPayment: (body) => post(apiUrl('/api/payments/razorpay/verify'), body),
+  payDemo: (orderId, method) => post(apiUrl('/api/payments/demo'), { orderId, method }),
 
-  register: (body) => post('/api/customer/register', body),
-  login: (email, password) => post('/api/customer/login', { email, password }),
-  me: () => request('/api/customer/me'),
-  updateProfile: (body) => patch('/api/customer/profile', body),
-  changePassword: (current, next) => post('/api/customer/password', { current, next }),
-  addAddress: (body) => post('/api/customer/addresses', body),
-  deleteAddress: (id) => del(`/api/customer/addresses/${encodeURIComponent(id)}`),
-  toggleWishlist: (productId) => post('/api/customer/wishlist', { productId }),
+  register: (body) => post(apiUrl('/api/customer/register'), body),
+  login: (email, password) => post(apiUrl('/api/customer/login'), { email, password }),
+  me: () => request(apiUrl('/api/customer/me')),
+  updateProfile: (body) => patch(apiUrl('/api/customer/profile'), body),
+  changePassword: (current, next) => post(apiUrl('/api/customer/password'), { current, next }),
+  addAddress: (body) => post(apiUrl('/api/customer/addresses'), body),
+  deleteAddress: (id) => del(apiUrl(`/api/customer/addresses/${encodeURIComponent(id)}`)),
+  toggleWishlist: (productId) => post(apiUrl('/api/customer/wishlist'), { productId }),
 }
 
 export const money = (value) =>
