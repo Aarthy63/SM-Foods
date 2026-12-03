@@ -26,7 +26,6 @@ export default function Footer({ settings, payment, navigate }) {
           <h4>Company</h4>
           <a href="/about" onClick={go('/about')}>About us</a>
           <a href="/contact" onClick={go('/contact')}>Contact us</a>
-          <a href="/restaurants" onClick={go('/restaurants')}>Our restaurants</a>
           <a href="/offers" onClick={go('/offers')}>Offers</a>
           <a href="/admin">Admin panel ↗</a>
         </div>

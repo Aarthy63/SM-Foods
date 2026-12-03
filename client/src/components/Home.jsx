@@ -174,25 +174,6 @@ export default function Home({ menu, navigate, cart, onAdd, wishlist, onWish, lo
         </div>
       </ScrollReveal>
 
-      <ScrollReveal as="section" className="section restaurants-strip" variant="fade-up" scrub>
-        <div className="container">
-          <ScrollReveal as="div" className="section-head slim" variant="fade-up" scrub>
-            <div>
-              <span className="eyebrow">Our kitchens</span>
-              <h2 className="serif">Popular restaurants</h2>
-            </div>
-            <button className="text-button" type="button" onClick={() => navigate('/restaurants')}>All outlets →</button>
-          </ScrollReveal>
-          <div className="restaurant-grid">
-            {outlets.slice(0, 3).map((outlet) => (
-              <ScrollReveal key={outlet.id} variant="zoom" scrub>
-                <OutletCard outlet={outlet} navigate={navigate} />
-              </ScrollReveal>
-            ))}
-          </div>
-        </div>
-      </ScrollReveal>
-
       <ScrollReveal as="section" className="section offers-strip" variant="fade-up" scrub>
         <div className="container">
           <ScrollReveal as="div" className="section-head slim" variant="fade-up" scrub>
@@ -255,30 +236,6 @@ export default function Home({ menu, navigate, cart, onAdd, wishlist, onWish, lo
         </ScrollReveal>
       </ScrollReveal>
     </div>
-  )
-}
-
-export function OutletCard({ outlet, navigate }) {
-  return (
-    <article className="restaurant-card">
-      <div className="restaurant-media">
-        <img src={outlet.image} alt={outlet.name} loading="lazy" />
-        {!outlet.open && <span className="closed-tag">Closed</span>}
-        {outlet.offer && <span className="card-offer">{outlet.offer}</span>}
-      </div>
-      <div className="restaurant-body">
-        <h3>{outlet.name}</h3>
-        <p className="muted small">{outlet.cuisines?.join(' · ')}</p>
-        <div className="restaurant-meta">
-          <span className="rating-pill">★ {outlet.rating}</span>
-          <span>{outlet.deliveryTime}</span>
-          <span>{outlet.deliveryFee ? money(outlet.deliveryFee) : 'Free'} delivery</span>
-        </div>
-        <button className="btn ghost small" type="button" onClick={() => navigate('/menu')}>
-          View restaurant
-        </button>
-      </div>
-    </article>
   )
 }
 

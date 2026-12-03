@@ -3,7 +3,6 @@ import Header from './components/Header.jsx'
 import Home from './components/Home.jsx'
 import MenuPage from './components/MenuPage.jsx'
 import FoodDetail from './components/FoodDetail.jsx'
-import Restaurants from './components/Restaurants.jsx'
 import Offers from './components/Offers.jsx'
 import { About, Contact } from './components/AboutContact.jsx'
 import CartPage from './components/CartPage.jsx'
@@ -273,7 +272,6 @@ export default function App() {
         onAdd={addToCart}
       />
     ),
-    '/restaurants': () => <Restaurants restaurants={menu.outlets} navigate={navigate} />,
     '/offers': () => <Offers coupons={menu.coupons} testimonials={menu.testimonials} navigate={navigate} />,
     '/about': () => <About settings={menu.settings} navigate={navigate} />,
     '/contact': () => <Contact settings={menu.settings} outlets={menu.outlets} />,

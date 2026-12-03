@@ -2,7 +2,6 @@ import { useEffect, useRef, useState } from 'react'
 
 const NAV = [
   { to: '/', label: 'Home' },
-  { to: '/restaurants', label: 'Restaurants' },
   { to: '/menu', label: 'Food Menu' },
   { to: '/offers', label: 'Offers' },
   { to: '/about', label: 'About Us' },
@@ -78,7 +77,7 @@ export default function Header({
           <input
             value={text}
             onChange={(event) => setText(event.target.value)}
-            placeholder="Search food or restaurant…"
+            placeholder="Search food or dish…"
             aria-label="Search food"
           />
           <button type="submit">Search</button>
