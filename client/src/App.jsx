@@ -15,7 +15,7 @@ import TrackOrder from './components/TrackOrder.jsx'
 import Legal from './components/Legal.jsx'
 import CartDrawer from './components/CartDrawer.jsx'
 import Footer from './components/Footer.jsx'
-import { isApiConfigured, splitDeploySetupHint } from '../../shared/api-url.js'
+import { isApiConfigured, splitDeploySetupHint } from './api-url.js'
 import { api, discountPrice, getToken, setToken } from './api.js'
 
 const CART_KEY = 'sm-foods-cart-v2'

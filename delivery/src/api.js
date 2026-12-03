@@ -1,4 +1,4 @@
-import { apiUrl } from '../../shared/api-url.js'
+import { apiUrl } from './api-url.js'
 
 const TOKEN_KEY = 'sm-foods-rider-token'
 
