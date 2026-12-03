@@ -44,6 +44,34 @@ Environment (required **before** build):
 
 After changing `VITE_API_URL`, **manual redeploy** so Render rebuilds the site.
 
+## Admin panel (Static Site)
+
+| Setting | Value |
+| --- | --- |
+| Build | `npm install && npm run build:admin` |
+| Publish directory | `dist/admin` |
+
+Optional env: `VITE_API_URL=https://sm-foods-server.onrender.com`
+
+Default login: `admin@smfoods.in` / `smfoods@2026` (override with server env).
+
+## Rider / delivery panel (Static Site)
+
+| Setting | Value |
+| --- | --- |
+| Build | `npm install && npm run build:delivery` |
+| Publish directory | `dist/delivery` |
+
+Demo riders: `ravi@smfoods.in` or `anil@smfoods.in` / `rider@2026`.
+
+## API — allow all frontends (CORS)
+
+On **sm-foods-server**, set:
+
+`CORS_ORIGINS` = `https://sm-foods-frontend.onrender.com,https://sm-foods-admin.onrender.com,https://sm-foods-delivery.onrender.com`
+
+(Or leave unset — defaults include these three when `API_ONLY=1` on Render.)
+
 ## One URL (optional)
 
 Use a single **Web Service** instead of a static client:

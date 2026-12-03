@@ -27,7 +27,11 @@ let corsOrigins = (process.env.CORS_ORIGINS || '')
   .filter(Boolean)
 
 if (!corsOrigins.length && (apiOnly || process.env.RENDER)) {
-  corsOrigins = ['https://sm-foods-frontend.onrender.com']
+  corsOrigins = [
+    'https://sm-foods-frontend.onrender.com',
+    'https://sm-foods-admin.onrender.com',
+    'https://sm-foods-delivery.onrender.com',
+  ]
 }
 
 if (corsOrigins.length) {
