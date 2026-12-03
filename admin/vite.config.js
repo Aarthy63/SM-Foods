@@ -13,6 +13,7 @@ export default defineConfig(({ command, mode }) => {
 
   return {
     root: fileURLToPath(new URL('.', import.meta.url)),
+    publicDir: fileURLToPath(new URL('../client/public', import.meta.url)),
     envDir: projectRoot,
     cacheDir: fileURLToPath(new URL('../node_modules/.vite-admin', import.meta.url)),
     base,
