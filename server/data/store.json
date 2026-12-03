@@ -2196,6 +2196,89 @@
   ],
   "orders": [
     {
+      "id": "676b3c3d-0709-4d6c-8b1e-2a6c4f991a7d",
+      "orderNo": "SM20261202-6C3F",
+      "customerId": "",
+      "items": [
+        {
+          "productId": "gobi-fried-rice-or-noodles",
+          "name": "Gobi Fried Rice or Noodles",
+          "image": "/images/dishes/gobi-fried-rice-or-noodles.svg",
+          "veg": true,
+          "size": "",
+          "addons": [],
+          "note": "",
+          "unitPrice": 149,
+          "price": 149,
+          "qty": 2,
+          "lineTotal": 298
+        },
+        {
+          "productId": "paneer-kulcha",
+          "name": "Paneer Kulcha",
+          "image": "/images/dishes/paneer-kulcha.svg",
+          "veg": true,
+          "size": "",
+          "addons": [],
+          "note": "",
+          "unitPrice": 99,
+          "price": 99,
+          "qty": 1,
+          "lineTotal": 99
+        },
+        {
+          "productId": "fish-masala",
+          "name": "Fish Masala",
+          "image": "/images/dishes/fish-masala.svg",
+          "veg": false,
+          "size": "",
+          "addons": [],
+          "note": "",
+          "unitPrice": 299,
+          "price": 299,
+          "qty": 1,
+          "lineTotal": 299
+        }
+      ],
+      "subtotal": 696,
+      "discount": 0,
+      "coupon": null,
+      "deliveryFee": 0,
+      "tax": 34.8,
+      "total": 730.8,
+      "customer": {
+        "name": "Aarthy kutty",
+        "phone": "883826529",
+        "email": "Shasteyogesh@gmail.com",
+        "address": "136 Chinnakanmai Cmr Road",
+        "notes": ""
+      },
+      "address": {
+        "label": "Home",
+        "line": "136 Chinnakanmai Cmr Road",
+        "area": "dsadasd",
+        "city": "Hyderabad",
+        "pincode": "625009"
+      },
+      "outletId": "jubilee-hills",
+      "type": "delivery",
+      "slot": "As soon as possible",
+      "instructions": "assdsad",
+      "paymentMethod": "razorpay",
+      "paymentStatus": "pending",
+      "paymentRef": "order_U7Fv4ze6b1u1bb",
+      "status": "placed",
+      "partner": null,
+      "note": "",
+      "timeline": [
+        {
+          "status": "placed",
+          "at": "2026-12-02T17:10:44.968Z"
+        }
+      ],
+      "createdAt": "2026-12-02T17:10:44.968Z"
+    },
+    {
       "id": "8ca3a789-33d3-4cc5-992e-6b1b36a44301",
       "orderNo": "SM20261202-93B7",
       "customerId": "",

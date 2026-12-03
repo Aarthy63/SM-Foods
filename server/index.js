@@ -12,6 +12,8 @@ const root = path.resolve(here, '..')
 const production = process.argv.includes('--prod') || process.env.NODE_ENV === 'production'
 const configuredPort = Number(process.env.PORT)
 const port = Number.isInteger(configuredPort) && configuredPort > 0 ? configuredPort : 3000
+const host = process.env.HOST || (process.env.RENDER ? '0.0.0.0' : '127.0.0.1')
+const apiOnly = process.env.API_ONLY === '1' || process.env.API_ONLY === 'true'
 
 await initDb()
 
@@ -19,10 +21,32 @@ const app = express()
 app.disable('x-powered-by')
 app.use(express.json({ limit: '256kb' }))
 
+const corsOrigins = (process.env.CORS_ORIGINS || '')
+  .split(',')
+  .map((s) => s.trim())
+  .filter(Boolean)
+
+if (corsOrigins.length) {
+  app.use((req, res, next) => {
+    const origin = req.headers.origin
+    if (origin && corsOrigins.includes(origin)) {
+      res.setHeader('Access-Control-Allow-Origin', origin)
+      res.setHeader('Vary', 'Origin')
+    }
+    res.setHeader('Access-Control-Allow-Methods', 'GET,HEAD,PUT,PATCH,POST,DELETE,OPTIONS')
+    res.setHeader('Access-Control-Allow-Headers', 'Content-Type, Authorization')
+    if (req.method === 'OPTIONS') return res.status(204).end()
+    next()
+  })
+}
+
 app.use('/api', api)
 
-if (production) {
-  const clientDist = path.join(root, 'dist', 'client')
+const clientDist = path.join(root, 'dist', 'client')
+const hasClientBuild = existsSync(path.join(clientDist, 'index.html'))
+const serveBundledFrontends = production && hasClientBuild && !apiOnly
+
+if (serveBundledFrontends) {
   const adminDist = path.join(root, 'dist', 'admin')
   const deliveryDist = path.join(root, 'dist', 'delivery')
 
@@ -66,9 +90,9 @@ if (production) {
   })
 }
 
-const server = app.listen(port, '127.0.0.1')
+const server = app.listen(port, host)
 server.on('listening', () => {
-  console.log(`SM Foods API at http://127.0.0.1:${port} (${production ? 'production' : 'development'})`)
+  console.log(`SM Foods API at http://${host}:${port} (${production ? 'production' : 'development'})`)
   const pay = paymentConfig()
   console.log(`[payment] ${pay.mode === 'razorpay' ? `Razorpay (${pay.keyId})` : 'Demo mode — add RAZORPAY_KEY_ID / RAZORPAY_KEY_SECRET to .env'}`)
   if (!production) {
