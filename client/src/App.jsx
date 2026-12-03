@@ -15,7 +15,6 @@ import TrackOrder from './components/TrackOrder.jsx'
 import Legal from './components/Legal.jsx'
 import CartDrawer from './components/CartDrawer.jsx'
 import Footer from './components/Footer.jsx'
-import { isApiConfigured, splitDeploySetupHint } from './api-url.js'
 import { api, discountPrice, getToken, setToken } from './api.js'
 
 const CART_KEY = 'sm-foods-cart-v2'
@@ -79,11 +78,6 @@ export default function App() {
   const toastTimer = useRef(null)
 
   useEffect(() => {
-    if (import.meta.env.PROD && !isApiConfigured()) {
-      setError(splitDeploySetupHint())
-      setLoading(false)
-      return undefined
-    }
     const controller = new AbortController()
     setLoading(true)
     api

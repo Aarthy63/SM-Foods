@@ -8,7 +8,7 @@
 - On Render static: **`/api` does not exist** → 404
 
 The browser must call your **API Web Service**, for example  
-`https://sm-foods-api.onrender.com/api/menu`.
+`https://sm-foods-server.onrender.com/api/menu`.
 
 ## Step 1 — API (Web Service)
 
@@ -40,7 +40,7 @@ Environment (required **before** build):
 
 | Key | Value |
 | --- | --- |
-| `VITE_API_URL` | `https://YOUR-API.onrender.com` (no trailing slash) |
+| `VITE_API_URL` | `https://sm-foods-server.onrender.com` (no trailing slash) |
 
 After changing `VITE_API_URL`, **manual redeploy** so Render rebuilds the site.
 

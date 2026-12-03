@@ -1,6 +1,20 @@
-/** Build-time API origin for split deploys (Render static + API web service). */
+/** Production API when client and server are on separate Render services. */
+const PRODUCTION_API_ORIGIN = 'https://sm-foods-server.onrender.com'
+
 export function apiBase() {
-  return String(import.meta.env.VITE_API_URL || '').trim().replace(/\/$/, '')
+  const fromEnv = String(import.meta.env.VITE_API_URL || '').trim().replace(/\/$/, '')
+  if (fromEnv) return fromEnv
+
+  if (import.meta.env.PROD && typeof window !== 'undefined') {
+    const { hostname, protocol } = window.location
+    const onRenderStatic =
+      protocol === 'https:' &&
+      hostname.endsWith('.onrender.com') &&
+      hostname !== 'sm-foods-server.onrender.com'
+    if (onRenderStatic) return PRODUCTION_API_ORIGIN
+  }
+
+  return ''
 }
 
 export function isApiConfigured() {
@@ -9,8 +23,8 @@ export function isApiConfigured() {
 
 export function splitDeploySetupHint() {
   return (
-    'Set VITE_API_URL on Render to your API Web Service (example: https://sm-foods-api.onrender.com), ' +
-    'then redeploy this static site. The storefront cannot serve /api — only the Node API can.'
+    'Set VITE_API_URL to https://sm-foods-server.onrender.com on the Render static site, ' +
+    'or open the site at https://sm-foods-frontend.onrender.com (API is picked automatically).'
   )
 }
 
